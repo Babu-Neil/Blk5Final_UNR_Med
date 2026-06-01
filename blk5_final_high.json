@@ -1,0 +1,1486 @@
+[
+    {
+        "id": 1,
+        "faculty": "Thomas Gould",
+        "session": "B5: Neurohistology Review",
+        "question": "A researcher is mapping the cellular components of the blood-brain barrier. While endothelial tight junctions form the primary physical barrier, which specific glial cells are responsible for extending perivascular 'end-feet' to induce and maintain these tight junctions?",
+        "options": [
+            "Ependymal cells",
+            "Microglia",
+            "Astrocytes",
+            "Oligodendrocytes",
+            "Schwann cells"
+        ],
+        "correct_answer": "Astrocytes",
+        "explanation": "Astrocytes are specialized glial cells in the central nervous system that physically support the blood-brain barrier by wrapping cerebral capillaries with perivascular end-feet. They secrete factors that signal endothelial cells to form and maintain the highly restrictive continuous tight junctions[cite: 56]."
+    },
+    {
+        "id": 2,
+        "faculty": "Robert Renden",
+        "session": "B5: (REQUIRED) Neurotransmission 1 And 2",
+        "question": "Two excitatory synapses located on completely different dendritic branches of a single cortical neuron fire simultaneously. The resulting postsynaptic potentials travel to the axon hillock and combine to reach the action potential threshold. Which neurophysiological process does this demonstrate?",
+        "options": [
+            "Temporal summation",
+            "Spatial summation",
+            "Post-tetanic potentiation",
+            "Retrograde signaling",
+            "Presynaptic facilitation"
+        ],
+        "correct_answer": "Spatial summation",
+        "explanation": "Spatial summation occurs when multiple subthreshold postsynaptic potentials, generated at distinct physical locations (different synapses) on the neuron, arrive at the axon hillock simultaneously and add together to trigger an action potential[cite: 56]."
+    },
+    {
+        "id": 3,
+        "faculty": "Robert Renden",
+        "session": "B5: (REQUIRED) Neurotransmission 1 And 2",
+        "question": "While the vast majority of synapses in the human nervous system are chemical, electrical synapses (gap junctions) exist in specific regions. Which of the following functional characteristics uniquely distinguishes an electrical synapse from a chemical synapse?",
+        "options": [
+            "They exclusively transmit inhibitory signals",
+            "They depend heavily on massive presynaptic calcium influx",
+            "They involve a characteristic synaptic delay of 1-2 milliseconds",
+            "They allow for near-instantaneous, bidirectional ion flow",
+            "They utilize neurotransmitter-filled vesicles"
+        ],
+        "correct_answer": "They allow for near-instantaneous, bidirectional ion flow",
+        "explanation": "Electrical synapses connect the cytoplasm of adjacent cells directly via gap junctions, allowing for the direct, bidirectional, and almost instantaneous flow of ions and small molecules. This is in sharp contrast to chemical synapses, which are unidirectional and feature a measurable synaptic delay[cite: 56]."
+    },
+    {
+        "id": 4,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Superficial Face",
+        "question": "A 62-year-old man presents with sudden facial asymmetry. Physical examination reveals that he cannot wrinkle his right forehead, close his right eye tightly, or smile on the right side of his face. Where is the most likely anatomic location of this lesion?",
+        "options": [
+            "Left primary motor cortex",
+            "Right trigeminal nerve",
+            "Left facial nerve",
+            "Right facial nerve",
+            "Left internal capsule"
+        ],
+        "correct_answer": "Right facial nerve",
+        "explanation": "Paralysis affecting the entire ipsilateral half of the face (including the forehead) indicates a lower motor neuron lesion of the facial nerve (such as Bell's palsy). Upper motor neuron lesions (e.g., stroke in the motor cortex) typically spare the upper face due to bilateral cortical innervation[cite: 56]."
+    },
+    {
+        "id": 5,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Superficial Face",
+        "question": "A 55-year-old woman complains of brief, excruciating electric shock-like pain over her right cheek and upper lip, triggered simply by brushing her teeth. The nerve primarily involved in this condition exits the cranial cavity through which of the following specific foramina?",
+        "options": [
+            "Foramen ovale",
+            "Stylomastoid foramen",
+            "Foramen rotundum",
+            "Jugular foramen",
+            "Superior orbital fissure"
+        ],
+        "correct_answer": "Foramen rotundum",
+        "explanation": "The patient's symptoms are classic for trigeminal neuralgia involving the maxillary division (V2). The maxillary nerve provides sensory innervation to the cheek and upper lip and exits the middle cranial fossa specifically via the foramen rotundum[cite: 56]."
+    },
+    {
+        "id": 6,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy Infratemporal Fossa",
+        "question": "A patient suffers a complex skull base fracture that cleanly transects the cranial nerve exiting through the foramen ovale. Which of the following functional deficits will most likely be observed on physical examination?",
+        "options": [
+            "Deviation of the uvula to the contralateral side",
+            "Loss of sensation over the forehead",
+            "Weakness in elevating the mandible",
+            "Loss of taste on the anterior two-thirds of the tongue",
+            "Inability to forcefully close the eyelids"
+        ],
+        "correct_answer": "Weakness in elevating the mandible",
+        "explanation": "The mandibular division of the trigeminal nerve (CN V3) exits the skull via the foramen ovale. It carries the branchiomotor fibers that innervate the muscles of mastication (masseter, temporalis, medial and lateral pterygoids), so a lesion here causes weakness in elevating and moving the jaw[cite: 56]."
+    },
+    {
+        "id": 7,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy Infratemporal Fossa",
+        "question": "During a dissection, a large artery is identified ascending to enter the cranial cavity through a small opening just posterior to the foramen ovale. Traumatic rupture of this specific artery classically causes which of the following life-threatening conditions?",
+        "options": [
+            "Subarachnoid hemorrhage",
+            "Epidural hematoma",
+            "Subdural hematoma",
+            "Cavernous sinus thrombosis",
+            "Intraparenchymal hemorrhage"
+        ],
+        "correct_answer": "Epidural hematoma",
+        "explanation": "The artery entering the skull through the foramen spinosum is the middle meningeal artery. It courses between the dura mater and the inner table of the skull. It is highly susceptible to tearing in pterion fractures, which classically results in a rapidly expanding epidural hematoma[cite: 56]."
+    },
+    {
+        "id": 8,
+        "faculty": "Thomas Gould",
+        "session": "B5: Neuromuscular Junction",
+        "question": "A 32-year-old woman presents with ptosis and diplopia that progressively worsen towards the end of the day. Intravenous administration of edrophonium significantly but transiently improves her symptoms. This patient's condition is most likely caused by autoantibodies directed against which of the following targets?",
+        "options": [
+            "Presynaptic voltage-gated calcium channels",
+            "Presynaptic SNARE proteins",
+            "Acetylcholinesterase in the synaptic cleft",
+            "Postsynaptic nicotinic acetylcholine receptors",
+            "Postsynaptic muscarinic acetylcholine receptors"
+        ],
+        "correct_answer": "Postsynaptic nicotinic acetylcholine receptors",
+        "explanation": "The patient has Myasthenia Gravis, characterized by fatigable weakness of extraocular and bulbar muscles. The pathophysiology is driven by autoantibodies that bind to and destroy postsynaptic nicotinic acetylcholine receptors at the neuromuscular junction[cite: 56]."
+    },
+    {
+        "id": 9,
+        "faculty": "Thomas Gould",
+        "session": "B5: Neuromuscular Junction",
+        "question": "A farm worker is brought to the emergency department after accidental exposure to an organophosphate insecticide. He presents with severe bradycardia, profuse salivation, lacrimation, diarrhea, and widespread muscle fasciculations. What is the primary mechanism of toxicity for this chemical agent?",
+        "options": [
+            "Irreversible inhibition of acetylcholinesterase",
+            "Stimulation of presynaptic autoreceptors",
+            "Blockade of postsynaptic nicotinic receptors",
+            "Cleavage of presynaptic synaptobrevin",
+            "Inhibition of choline acetyltransferase"
+        ],
+        "correct_answer": "Irreversible inhibition of acetylcholinesterase",
+        "explanation": "Organophosphates act by covalently binding to and irreversibly inhibiting acetylcholinesterase. This leads to a massive, toxic accumulation of acetylcholine in the synaptic cleft, causing severe overstimulation of both muscarinic and nicotinic receptors[cite: 56]."
+    },
+    {
+        "id": 10,
+        "faculty": "Marin Pilloud",
+        "session": "B5: Anatomy- Cranial Cavity",
+        "question": "A patient with a severe bacterial infection of the upper lip develops periorbital edema and ophthalmoplegia, and an MRI confirms cavernous sinus thrombosis. Because it travels 'freely' within the central lumen of the sinus rather than the lateral dural wall, which of the following cranial nerves is typically impaired first?",
+        "options": [
+            "Trochlear nerve (CN IV)",
+            "Abducens nerve (CN VI)",
+            "Oculomotor nerve (CN III)",
+            "Ophthalmic nerve (CN V1)",
+            "Maxillary nerve (CN V2)"
+        ],
+        "correct_answer": "Abducens nerve (CN VI)",
+        "explanation": "While CN III, IV, V1, and V2 are embedded within the lateral dural wall of the cavernous sinus, the abducens nerve (CN VI) runs freely through the center of the sinus directly alongside the internal carotid artery. This central location makes it uniquely vulnerable to early compression by a thrombosis[cite: 56]."
+    },
+    {
+        "id": 11,
+        "faculty": "Marin Pilloud",
+        "session": "B5: Anatomy- Cranial Cavity",
+        "question": "During a neurosurgical procedure, the surgeon identifies the structures passing through the foramen magnum. Besides the medulla oblongata, its meninges, and the vertebral arteries, which of the following neurovascular structures uniquely ascends into the cranial cavity through this massive foramen?",
+        "options": [
+            "The internal carotid arteries",
+            "The middle meningeal artery",
+            "The spinal accessory nerve (CN XI)",
+            "The glossopharyngeal nerve",
+            "The hypoglossal nerve"
+        ],
+        "correct_answer": "The spinal accessory nerve (CN XI)",
+        "explanation": "The spinal root of the accessory nerve (CN XI) uniquely ascends from the upper cervical spinal cord, passing upward through the foramen magnum into the skull, before joining the cranial root and exiting via the jugular foramen[cite: 56]."
+    },
+    {
+        "id": 12,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Vision 1",
+        "question": "During visual phototransduction in a rod cell, the absorption of a photon by rhodopsin ultimately leads to the closure of cation channels in the outer segment membrane. Which of the following intracellular changes directly causes these channels to close?",
+        "options": [
+            "An increase in cyclic AMP (cAMP)",
+            "Inhibition of the sodium-potassium pump",
+            "A decrease in cyclic GMP (cGMP)",
+            "Activation of voltage-gated calcium channels",
+            "Release of calcium from the endoplasmic reticulum"
+        ],
+        "correct_answer": "A decrease in cyclic GMP (cGMP)",
+        "explanation": "In phototransduction, light activates phosphodiesterase, which rapidly hydrolyzes and decreases intracellular levels of cyclic GMP (cGMP). The drop in cGMP directly causes the cGMP-gated cation channels to close, leading to cellular hyperpolarization[cite: 56]."
+    },
+    {
+        "id": 13,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Vision 1",
+        "question": "A physician specifically examines the fovea centralis, a small pit located in the macula lutea. Which of the following best describes the specific histological composition of the photoreceptor layer in this exact region to facilitate maximal visual acuity?",
+        "options": [
+            "Contains a high density of both rods and cones",
+            "Contains exclusively cone photoreceptors",
+            "Contains exclusively rod photoreceptors",
+            "Devoid of photoreceptors, containing only ganglion cell axons",
+            "Contains a uniform mix of rods and bipolar cells"
+        ],
+        "correct_answer": "Contains exclusively cone photoreceptors",
+        "explanation": "The fovea centralis is responsible for the highest visual acuity and detailed color vision. Histologically, it contains exclusively cone photoreceptors packed at an extreme density, with all inner retinal layers pushed aside to allow unimpeded light access[cite: 56]."
+    },
+    {
+        "id": 14,
+        "faculty": "Gillian Moritz",
+        "session": "Orbit B5: Anatomy-",
+        "question": "A 19-year-old man presents to the emergency room after being struck in the eye with a baseball. He reports diplopia that worsens when he attempts to look upward. A CT scan confirms an orbital floor blowout fracture. Entrapment of which extraocular muscle is most likely responsible for this specific gaze restriction?",
+        "options": [
+            "Superior oblique",
+            "Lateral rectus",
+            "Inferior rectus",
+            "Superior rectus",
+            "Medial rectus"
+        ],
+        "correct_answer": "Inferior rectus",
+        "explanation": "An orbital floor blowout fracture often causes the inferior rectus muscle and surrounding orbital fat to prolapse and become mechanically entrapped in the fracture defect in the maxillary bone, tethering the eye and restricting upward gaze[cite: 56]."
+    },
+    {
+        "id": 15,
+        "faculty": "Gillian Moritz",
+        "session": "Orbit B5: Anatomy-",
+        "question": "A patient with severe dry eye is found to have a lesion interrupting the parasympathetic innervation to the lacrimal gland. The preganglionic parasympathetic fibers destined for the lacrimal gland travel through which of the following nerves before synapsing in the pterygopalatine ganglion?",
+        "options": [
+            "Lesser petrosal nerve",
+            "Greater petrosal nerve",
+            "Chorda tympani",
+            "Deep petrosal nerve",
+            "Nasociliary nerve"
+        ],
+        "correct_answer": "Greater petrosal nerve",
+        "explanation": "Parasympathetic innervation to the lacrimal gland branches from the facial nerve (CN VII) as the greater petrosal nerve. It joins the deep petrosal nerve to form the nerve of the pterygoid canal, which then synapses in the pterygopalatine ganglion[cite: 56]."
+    },
+    {
+        "id": 16,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Vision 2",
+        "question": "A 45-year-old woman presents with frequent headaches and clumsiness, noting she has been bumping into door frames recently. Visual field testing demonstrates a bitemporal hemianopsia. An MRI of the brain is most likely to show a mass compressing which of the following structures?",
+        "options": [
+            "Left lateral geniculate nucleus",
+            "Optic chiasm",
+            "Right optic tract",
+            "Meyer's loop",
+            "Primary visual cortex"
+        ],
+        "correct_answer": "Optic chiasm",
+        "explanation": "Bitemporal hemianopsia is the classic visual field defect caused by a lesion (such as a pituitary adenoma) compressing the crossing nasal retinal fibers exactly at the optic chiasm, eliminating the temporal visual fields of both eyes[cite: 56]."
+    },
+    {
+        "id": 17,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Vision 2",
+        "question": "A 68-year-old man presents with an acute loss of vision in the left half of his visual field in both eyes (left homonymous hemianopsia). However, the very central portion of his left visual field remains intact. This 'macular sparing' is most commonly associated with an ischemic infarction of which of the following arteries?",
+        "options": [
+            "Right middle cerebral artery",
+            "Left posterior cerebral artery",
+            "Right posterior cerebral artery",
+            "Left anterior cerebral artery",
+            "Right anterior choroidal artery"
+        ],
+        "correct_answer": "Right posterior cerebral artery",
+        "explanation": "A right PCA stroke causes a left homonymous hemianopsia by destroying the primary visual cortex in the occipital lobe. Macular sparing frequently occurs because the occipital pole (representing the macula) receives dual collateral blood supply from the middle cerebral artery[cite: 56]."
+    },
+    {
+        "id": 18,
+        "faculty": "Mitchell Strominger",
+        "session": "B5: (REQUIRED) Eye Movement and Strabismus",
+        "question": "A 65-year-old man with poorly controlled diabetes presents with sudden onset of double vision. His right eye is deviated downward and outward, and he has severe ptosis of the right eyelid. However, his right pupil is normally sized and reactive to light. This pupil-sparing presentation is most characteristic of microvascular ischemia affecting which nerve?",
+        "options": [
+            "Trochlear nerve (CN IV)",
+            "Abducens nerve (CN VI)",
+            "Oculomotor nerve (CN III)",
+            "Optic nerve (CN II)",
+            "Facial nerve (CN VII)"
+        ],
+        "correct_answer": "Oculomotor nerve (CN III)",
+        "explanation": "A complete CN III palsy results in a 'down and out' eye with severe ptosis. In diabetic microvascular ischemia, the lesion affects the nerve core but classically spares the superficial parasympathetic pupillary fibers, resulting in a pupil-sparing presentation[cite: 56]."
+    },
+    {
+        "id": 19,
+        "faculty": "Mitchell Strominger",
+        "session": "B5: (REQUIRED) Eye Movement and Strabismus",
+        "question": "A 50-year-old man presents with vertical diplopia that worsens when he looks down and to the left. To compensate and minimize the double vision, he consistently tilts his head to his left shoulder. A palsy of which of the following cranial nerves is most likely responsible?",
+        "options": [
+            "Right oculomotor nerve (CN III)",
+            "Left oculomotor nerve (CN III)",
+            "Right trochlear nerve (CN IV)",
+            "Left trochlear nerve (CN IV)"
+        ],
+        "correct_answer": "Right trochlear nerve (CN IV)",
+        "explanation": "A right trochlear nerve (CN IV) palsy paralyzes the superior oblique muscle, causing the right eye to drift upward and extort. To align the visual axes and minimize the diplopia, the patient unconsciously tilts their head to the opposite (left) shoulder[cite: 56]."
+    },
+    {
+        "id": 20,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy - Ear",
+        "question": "A patient complains of decreased hearing in his right ear. During the Rinne test, the tuning fork is heard longer when placed on the right mastoid process than when held next to the right pinna. The Weber test lateralizes to the right ear. These findings are most consistent with which of the following?",
+        "options": [
+            "Sensorineural hearing loss in the left ear",
+            "Conductive hearing loss in the right ear",
+            "Sensorineural hearing loss in the right ear",
+            "Conductive hearing loss in the left ear",
+            "Normal hearing bilaterally"
+        ],
+        "correct_answer": "Conductive hearing loss in the right ear",
+        "explanation": "A negative Rinne test (bone conduction greater than air conduction) indicates a conductive hearing loss. The Weber test lateralizing to the affected (right) ear confirms this, as the conductive deficit masks ambient room noise, making bone conduction appear louder[cite: 56]."
+    },
+    {
+        "id": 21,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy - Ear",
+        "question": "The accumulation of fluid in the middle ear cavity often occurs due to the dysfunction of the pharyngotympanic (Eustachian) tube. Which of the following muscles is primarily responsible for actively opening this tube during swallowing?",
+        "options": [
+            "Levator veli palatini",
+            "Tensor veli palatini",
+            "Stapedius",
+            "Tensor tympani",
+            "Salpingopharyngeus"
+        ],
+        "correct_answer": "Tensor veli palatini",
+        "explanation": "The tensor veli palatini muscle, innervated by the mandibular division of the trigeminal nerve (V3), actively contracts during swallowing or yawning to open the Eustachian tube and equalize pressure in the middle ear[cite: 56]."
+    },
+    {
+        "id": 22,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Anatomy- Vestibular",
+        "question": "A 30-year-old woman with a history of multiple sclerosis presents with double vision. When she looks to the right, her right eye abducts fully but exhibits nystagmus, while her left eye completely fails to adduct past the midline. A demyelinating lesion is most likely located in which of the following structures?",
+        "options": [
+            "Right abducens nucleus",
+            "Left medial longitudinal fasciculus (MLF)",
+            "Right medial longitudinal fasciculus (MLF)",
+            "Left oculomotor nucleus",
+            "Paramedian pontine reticular formation (PPRF)"
+        ],
+        "correct_answer": "Left medial longitudinal fasciculus (MLF)",
+        "explanation": "Internuclear Ophthalmoplegia (INO) is caused by a lesion in the Medial Longitudinal Fasciculus (MLF), which disrupts communication between the abducens nucleus and the contralateral oculomotor nucleus, leading to an ipsilateral adduction deficit[cite: 56]."
+    },
+    {
+        "id": 23,
+        "faculty": "Luis Aguilar",
+        "session": "B5: Physiology Of The Ear",
+        "question": "Inside the cochlea, the physical properties of the basilar membrane allow it to perform a mechanical frequency analysis of incoming sound waves. Which of the following physical characteristics corresponds correctly to the location of maximal displacement on the basilar membrane?",
+        "options": [
+            "High-frequency sounds displace the wide, floppy apex of the membrane",
+            "Low-frequency sounds displace the narrow, stiff base of the membrane",
+            "High-frequency sounds displace the narrow, stiff base of the membrane",
+            "Low-frequency sounds displace the stria vascularis exclusively",
+            "All frequencies displace the entire membrane equally"
+        ],
+        "correct_answer": "High-frequency sounds displace the narrow, stiff base of the membrane",
+        "explanation": "Tonotopy is dictated by the structural gradient of the basilar membrane. The base of the membrane (near the oval window) is narrow and stiff, resonating maximally to high-frequency sounds, while the apex is wide and floppy, resonating to low frequencies[cite: 56]."
+    },
+    {
+        "id": 24,
+        "faculty": "Luis Aguilar",
+        "session": "B5: Physiology Of The Ear",
+        "question": "During auditory transduction, the deflection of stereocilia on inner hair cells opens mechanically-gated channels, allowing an influx of cations. Which of the following ions is primarily responsible for this rapid depolarizing current, and from which fluid compartment does it originate?",
+        "options": [
+            "Sodium from the perilymph",
+            "Potassium from the endolymph",
+            "Calcium from the perilymph",
+            "Potassium from the cortilymph",
+            "Sodium from the endolymph"
+        ],
+        "correct_answer": "Potassium from the endolymph",
+        "explanation": "The apical surface of auditory hair cells is bathed in endolymph, which possesses a uniquely high concentration of potassium (+80 mV potential). Mechanical opening of tip links allows a massive influx of potassium from the endolymph to rapidly depolarize the cell[cite: 56]."
+    },
+    {
+        "id": 25,
+        "faculty": "Christopher Way",
+        "session": "B5: (Pre-Recorded Video) Stroke",
+        "question": "A 62-year-old man presents with acute onset of severe vertigo, difficulty swallowing (dysphagia), and hoarseness. Examination reveals loss of pain and temperature sensation on the right side of his face and the left side of his body, along with a right-sided Horner's syndrome. An occlusion of which artery is most likely responsible?",
+        "options": [
+            "Left middle cerebral artery",
+            "Right posterior inferior cerebellar artery (PICA)",
+            "Left anterior inferior cerebellar artery (AICA)",
+            "Right anterior spinal artery",
+            "Left posterior cerebral artery"
+        ],
+        "correct_answer": "Right posterior inferior cerebellar artery (PICA)",
+        "explanation": "Lateral Medullary Syndrome (Wallenberg syndrome) is classically caused by occlusion of the posterior inferior cerebellar artery (PICA). It presents with vertigo, ipsilateral facial pain/temp loss, contralateral body pain/temp loss, ipsilateral Horner's, and distinctively hoarseness/dysphagia[cite: 56]."
+    },
+    {
+        "id": 26,
+        "faculty": "Christopher Way",
+        "session": "B5: (Pre-Recorded Video) Stroke",
+        "question": "A 55-year-old man suffers a massive stroke resulting in quadriplegia and anarthria (inability to speak). He remains fully conscious and can communicate only by blinking and looking upward. An occlusion of which of the following arteries is most likely responsible for this presentation?",
+        "options": [
+            "Middle cerebral artery",
+            "Posterior cerebral artery",
+            "Basilar artery",
+            "Anterior cerebral artery",
+            "Posterior inferior cerebellar artery"
+        ],
+        "correct_answer": "Basilar artery",
+        "explanation": "Locked-in Syndrome is caused by a massive ischemic lesion in the ventral pons due to basilar artery occlusion. It destroys the bilateral descending motor tracts (causing quadriplegia and anarthria) but spares the reticular activating system, leaving consciousness intact[cite: 56]."
+    },
+    {
+        "id": 27,
+        "faculty": "Christopher Way",
+        "session": "B5: (Pre-Recorded Video) Stroke",
+        "question": "A 58-year-old woman is evaluated for sudden onset weakness. On examination, she exhibits profound flaccid paralysis and sensory loss of her right lower extremity. However, her right arm and the right side of her face are completely spared. Which of the following cerebral arteries is most likely occluded?",
+        "options": [
+            "Right middle cerebral artery",
+            "Left middle cerebral artery",
+            "Left anterior cerebral artery",
+            "Right anterior cerebral artery",
+            "Left posterior cerebral artery"
+        ],
+        "correct_answer": "Left anterior cerebral artery",
+        "explanation": "The anterior cerebral artery (ACA) supplies the medial surface of the frontal and parietal lobes, where the lower extremity is mapped on the homunculus. An ACA stroke classically presents with contralateral motor and sensory deficits that primarily affect the leg, sparing the face and arm[cite: 56]."
+    },
+    {
+        "id": 28,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Superficial And Deep Neck",
+        "question": "A surgeon is performing a radical neck dissection. While exploring the deep cervical fascia, the surgeon opens the carotid sheath. Which of the following anatomical relationships correctly describes the typical arrangement of the neurovascular structures within this sheath?",
+        "options": [
+            "Internal jugular vein is medial, common carotid artery is lateral, vagus nerve is anterior",
+            "Vagus nerve is medial, internal jugular vein is lateral, common carotid artery is posterior",
+            "Common carotid artery is medial, internal jugular vein is lateral, vagus nerve is posterior",
+            "Common carotid artery is anterior, internal jugular vein is posterior, vagus nerve is medial",
+            "Internal jugular vein is medial, vagus nerve is lateral, common carotid artery is posterior"
+        ],
+        "correct_answer": "Common carotid artery is medial, internal jugular vein is lateral, vagus nerve is posterior",
+        "explanation": "Within the tubular investment of the carotid sheath, the standard anatomical arrangement positions the common (and internal) carotid artery medially, the internal jugular vein laterally, and the vagus nerve (CN X) posteriorly in the groove between them[cite: 56]."
+    },
+    {
+        "id": 29,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Superficial And Deep Neck",
+        "question": "A patient with a severe retropharyngeal abscess develops a rapid-onset mediastinitis. The infection most likely spread from the neck directly down into the posterior mediastinum through a fascial plane located between the alar fascia and which of the following structures?",
+        "options": [
+            "Pretracheal fascia",
+            "Carotid sheath",
+            "Prevertebral fascia",
+            "Investing fascia",
+            "Buccopharyngeal fascia"
+        ],
+        "correct_answer": "Prevertebral fascia",
+        "explanation": "The 'danger space' of the neck provides a direct, unimpeded conduit for infection to spread from the cervical region to the posterior mediastinum. It is located anatomically between the alar fascia anteriorly and the prevertebral fascia posteriorly[cite: 56]."
+    },
+    {
+        "id": 30,
+        "faculty": "Robert Renden",
+        "session": "B5: Somatosensory And Pain",
+        "question": "A patient sustains a knife wound resulting in a clean hemisection of the spinal cord at the T10 level on the right side (Brown-Séquard syndrome). Which of the following sensory deficits will be present below the level of the lesion?",
+        "options": [
+            "Bilateral loss of pain and temperature",
+            "Loss of pain and temperature on the right; loss of proprioception on the left",
+            "Bilateral loss of proprioception and vibration",
+            "Loss of pain and temperature on the left; loss of proprioception on the right",
+            "Complete loss of all sensory modalities on the right side only"
+        ],
+        "correct_answer": "Loss of pain and temperature on the left; loss of proprioception on the right",
+        "explanation": "In Brown-Séquard syndrome, a right-sided hemisection causes ipsilateral (right) loss of touch, vibration, and proprioception (dorsal columns ascend uncrossed), and contralateral (left) loss of pain and temperature (spinothalamic tract fibers cross within the cord)[cite: 56]."
+    },
+    {
+        "id": 31,
+        "faculty": "Robert Renden",
+        "session": "B5: Somatosensory And Pain",
+        "question": "When a person touches a hot stove, they immediately perceive a sharp, highly localized pain, followed a moment later by a dull, aching pain. Which of the following peripheral nerve fibers is primarily responsible for conducting the initial, sharp 'first pain'?",
+        "options": [
+            "Unmyelinated C fibers",
+            "Myelinated A-beta fibers",
+            "Thinly myelinated A-delta fibers",
+            "Myelinated Ia afferents",
+            "Unmyelinated autonomic postganglionic fibers"
+        ],
+        "correct_answer": "Thinly myelinated A-delta fibers",
+        "explanation": "Nociception utilizes two primary afferent fiber types. Thinly myelinated A-delta fibers conduct action potentials relatively quickly, mediating the sharp, intense 'first pain.' Unmyelinated C fibers conduct impulses slowly, mediating the delayed, dull 'second pain'[cite: 56]."
+    },
+    {
+        "id": 32,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Chemical Senses",
+        "question": "During the transduction of an odorant signal, the binding of an odor molecule to its receptor activates the G-protein Golf, leading to the activation of adenylate cyclase. The resulting intracellular increase in which of the following second messengers directly opens cation channels?",
+        "options": [
+            "IP3 (Inositol triphosphate)",
+            "DAG (Diacylglycerol)",
+            "cGMP (Cyclic guanosine monophosphate)",
+            "cAMP (Cyclic adenosine monophosphate)",
+            "Calcium"
+        ],
+        "correct_answer": "cAMP (Cyclic adenosine monophosphate)",
+        "explanation": "Olfactory transduction relies on the generation of cyclic AMP (cAMP) by adenylate cyclase. The increase in intracellular cAMP directly opens cyclic nucleotide-gated cation channels, allowing sodium and calcium to enter and depolarize the olfactory receptor neuron[cite: 56]."
+    },
+    {
+        "id": 33,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Chemical Senses",
+        "question": "A patient undergoes surgical removal of a benign tumor in the middle ear cavity. Following the procedure, the patient complains of a significant loss of taste sensation on the anterior aspect of their tongue. Damage to a branch of which cranial nerve is responsible?",
+        "options": [
+            "Trigeminal nerve (CN V)",
+            "Glossopharyngeal nerve (CN IX)",
+            "Facial nerve (CN VII)",
+            "Vagus nerve (CN X)",
+            "Hypoglossal nerve (CN XII)"
+        ],
+        "correct_answer": "Facial nerve (CN VII)",
+        "explanation": "Taste sensation to the anterior two-thirds of the tongue is carried by the chorda tympani, a branch of the facial nerve (CN VII). The chorda tympani travels through the middle ear cavity, making it highly vulnerable to injury during middle ear surgery[cite: 56]."
+    },
+    {
+        "id": 34,
+        "faculty": "Gillian Moritz; Patrick Russell",
+        "session": "B5: Ultrasound Eye-",
+        "question": "When utilizing point-of-care ultrasound to evaluate a patient with sudden vision loss and flashes of light, a hyperechoic, undulating membrane tethered specifically to the optic disc is visualized in the posterior segment. This finding is highly specific for:",
+        "options": [
+            "Cataracts",
+            "Vitreous hemorrhage",
+            "Retinal detachment",
+            "Lens subluxation",
+            "Papilledema"
+        ],
+        "correct_answer": "Retinal detachment",
+        "explanation": "On ocular ultrasound, a retinal detachment classically appears as a bright, hyperechoic, V-shaped or undulating membrane that remains tethered posteriorly at the optic disc, differentiating it from a posterior vitreous detachment[cite: 56]."
+    },
+    {
+        "id": 35,
+        "faculty": "Courtney Garrett; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Miguel Cara",
+        "question": "A patient presents with flaccid paralysis, severe muscle atrophy, prominent fasciculations, and absent deep tendon reflexes in the right arm. These findings indicate a lesion involving which specific motor pathway component?",
+        "options": [
+            "Primary motor cortex",
+            "Corticospinal tract",
+            "Upper motor neuron",
+            "Lower motor neuron",
+            "Basal ganglia"
+        ],
+        "correct_answer": "Lower motor neuron",
+        "explanation": "Flaccid paralysis, severe atrophy, fasciculations, and areflexia are classic, specific clinical signs of a Lower Motor Neuron (LMN) lesion, indicating damage to the anterior horn cells or the peripheral motor nerve itself[cite: 56]."
+    },
+    {
+        "id": 36,
+        "faculty": "Courtney Garrett; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Miguel Cara",
+        "question": "In the evaluation of neuromuscular weakness, the presence of visible, spontaneous, irregular twitches of individual motor units resting beneath the skin is frequently observed. What is the clinical term for these specific contractions?",
+        "options": [
+            "Myoclonus",
+            "Fibrillations",
+            "Fasciculations",
+            "Chorea",
+            "Tremor"
+        ],
+        "correct_answer": "Fasciculations",
+        "explanation": "Fasciculations are visible, spontaneous twitches of muscle fibers belonging to a single motor unit. They are a hallmark clinical sign of lower motor neuron denervation and irritability[cite: 56]."
+    },
+    {
+        "id": 37,
+        "faculty": "Thomas Gould",
+        "session": "B5: Spinal Cord And Descending Pathways",
+        "question": "A 68-year-old man presents with right-sided weakness. Physical examination reveals spasticity, hyperreflexia (3+ deep tendon reflexes), and a positive Babinski sign on the right. There is no significant muscle atrophy. These findings are most consistent with a lesion affecting which of the following structures?",
+        "options": [
+            "Right anterior horn cells",
+            "Right corticospinal tract",
+            "Left corticospinal tract",
+            "Left anterior horn cells",
+            "Right peripheral motor nerve"
+        ],
+        "correct_answer": "Left corticospinal tract",
+        "explanation": "Spasticity, hyperreflexia, and a positive Babinski sign without significant early atrophy are classic Upper Motor Neuron (UMN) signs. The descending corticospinal tract decussates in the lower medulla; thus, a left-sided UMN lesion causes right-sided signs[cite: 56]."
+    },
+    {
+        "id": 38,
+        "faculty": "Thomas Gould",
+        "session": "B5: Spinal Cord And Descending Pathways",
+        "question": "The descending corticospinal tract constitutes the primary pathway for fine, voluntary movement in humans. At what specific anatomical location does the majority (85-90%) of this tract decussate to innervate the contralateral side of the body?",
+        "options": [
+            "Anterior white commissure of the spinal cord",
+            "Middle cerebellar peduncle",
+            "Caudal medulla (pyramidal decussation)",
+            "Pontomedullary junction",
+            "Ventral tegmental decussation of the midbrain"
+        ],
+        "correct_answer": "Caudal medulla (pyramidal decussation)",
+        "explanation": "The primary motor fibers of the corticospinal tract travel ipsilaterally through the brainstem until they reach the pyramids of the caudal medulla, where 85-90% of the fibers decussate to form the lateral corticospinal tract[cite: 56]."
+    },
+    {
+        "id": 39,
+        "faculty": "Carl Sievert",
+        "session": "B5: Basal Ganglia",
+        "question": "Within the basal ganglia circuitry, the direct pathway facilitates voluntary movement. Which specific dopaminergic receptor subtype on striatal medium spiny neurons mediates this excitatory effect from the substantia nigra pars compacta?",
+        "options": [
+            "D2 receptors",
+            "D1 receptors",
+            "D3 receptors",
+            "D4 receptors",
+            "D5 receptors"
+        ],
+        "correct_answer": "D1 receptors",
+        "explanation": "Dopamine released from the substantia nigra excites the direct pathway (which promotes movement) by binding to Gs-coupled D1 receptors on striatal neurons. It inhibits the indirect pathway via Gi-coupled D2 receptors[cite: 56]."
+    },
+    {
+        "id": 40,
+        "faculty": "Carl Sievert",
+        "session": "B5: Basal Ganglia",
+        "question": "A 55-year-old develops violent, large-amplitude, flinging movements of the right arm and leg (hemiballismus). A discrete vascular lesion in which specific basal ganglia structure is most likely responsible?",
+        "options": [
+            "Right subthalamic nucleus",
+            "Left caudate nucleus",
+            "Right globus pallidus internus",
+            "Left subthalamic nucleus",
+            "Left substantia nigra"
+        ],
+        "correct_answer": "Left subthalamic nucleus",
+        "explanation": "Hemiballismus is a hyperkinetic movement disorder classically caused by an ischemic lesion in the contralateral subthalamic nucleus. This removes excitatory drive to the internal globus pallidus, decreasing its inhibitory output and disinhibiting the thalamus[cite: 56]."
+    },
+    {
+        "id": 41,
+        "faculty": "Carl Sievert",
+        "session": "B5: Supraspinal Control Of ANS",
+        "question": "A patient presents with ptosis, miosis, and anhidrosis on the left side of their face. This classic Horner's syndrome triad is caused by the disruption of postganglionic sympathetic fibers originating from which specific structure?",
+        "options": [
+            "Ciliary ganglion",
+            "Superior cervical ganglion",
+            "Pterygopalatine ganglion",
+            "Otic ganglion",
+            "Submandibular ganglion"
+        ],
+        "correct_answer": "Superior cervical ganglion",
+        "explanation": "Horner's syndrome results from an interruption of the sympathetic chain. Postganglionic sympathetic fibers supplying the head and neck (innervating the superior tarsal muscle, pupillary dilator, and facial sweat glands) originate exclusively in the superior cervical ganglion[cite: 56]."
+    },
+    {
+        "id": 42,
+        "faculty": "Carl Sievert",
+        "session": "B5: Supraspinal Control Of ANS",
+        "question": "Which of the following brain regions functions as the primary 'master control center' for coordinating autonomic nervous system outputs, neuroendocrine signaling, and maintaining systemic homeostasis?",
+        "options": [
+            "Thalamus",
+            "Amygdala",
+            "Hypothalamus",
+            "Hippocampus",
+            "Cerebellum"
+        ],
+        "correct_answer": "Hypothalamus",
+        "explanation": "The hypothalamus is the critical supraspinal integration center. It regulates virtually all autonomic functions, coordinates endocrine hormone release via the pituitary gland, manages thermoregulation, and controls fundamental homeostatic drives[cite: 56]."
+    },
+    {
+        "id": 43,
+        "faculty": "Thomas Gould",
+        "session": "B5: (REQUIRED) Interactive Session On Upper And Lower Motor Neuron Syndromes",
+        "question": "A 55-year-old man presents with progressive weakness. Examination reveals spasticity and hyperreflexia in the lower extremities, alongside profound atrophy and fasciculations in the upper extremities. What is the most likely diagnosis?",
+        "options": [
+            "Poliomyelitis",
+            "Guillain-Barré syndrome",
+            "Multiple sclerosis",
+            "Myasthenia gravis",
+            "Amyotrophic lateral sclerosis (ALS)"
+        ],
+        "correct_answer": "Amyotrophic lateral sclerosis (ALS)",
+        "explanation": "ALS (Lou Gehrig's disease) is a progressive neurodegenerative disorder that uniquely and selectively destroys both upper motor neurons (causing spasticity and hyperreflexia) and lower motor neurons (causing atrophy and fasciculations) simultaneously[cite: 56]."
+    },
+    {
+        "id": 44,
+        "faculty": "Thomas Gould",
+        "session": "B5: (REQUIRED) Interactive Session On Upper And Lower Motor Neuron Syndromes",
+        "question": "When distinguishing between motor neuron lesions on a physical exam, which of the following signs specifically and definitively points to a lower motor neuron (LMN) lesion rather than an upper motor neuron (UMN) lesion?",
+        "options": [
+            "Muscle weakness",
+            "Presence of fasciculations",
+            "Positive Babinski sign",
+            "Clasp-knife spasticity",
+            "Hyperreflexia"
+        ],
+        "correct_answer": "Presence of fasciculations",
+        "explanation": "Fasciculations (visible muscle twitches), profound atrophy, flaccidity, and areflexia are the specific clinical hallmarks of lower motor neuron (LMN) lesions, differentiating them from the spasticity and hyperreflexia of UMN lesions[cite: 56]."
+    },
+    {
+        "id": 45,
+        "faculty": "Carl Sievert",
+        "session": "B5: Cerebellum",
+        "question": "A patient with a history of chronic alcohol abuse presents with a wide-based, unsteady gait and truncal ataxia, but has intact finger-to-nose testing (no appendicular ataxia). A lesion localizing to which cerebellar region is most likely responsible?",
+        "options": [
+            "Cerebellar hemispheres",
+            "Flocculonodular lobe",
+            "Dentate nucleus",
+            "Middle cerebellar peduncle",
+            "Cerebellar vermis"
+        ],
+        "correct_answer": "Cerebellar vermis",
+        "explanation": "The midline cerebellar vermis is critical for truncal posture and gait coordination. Chronic alcoholic cerebellar degeneration classically damages the anterior vermis, leading to truncal ataxia while often sparing the lateral hemispheres (appendicular coordination)[cite: 56]."
+    },
+    {
+        "id": 46,
+        "faculty": "Carl Sievert",
+        "session": "B5: Cerebellum",
+        "question": "The cerebellar cortex computes complex sensorimotor information. Which of the following cells provides the sole, exclusive inhibitory output from the cerebellar cortex to the deep cerebellar nuclei?",
+        "options": [
+            "Granule cells",
+            "Mossy fibers",
+            "Purkinje cells",
+            "Climbing fibers",
+            "Basket cells"
+        ],
+        "correct_answer": "Purkinje cells",
+        "explanation": "Purkinje cells are the sole output neurons of the cerebellar cortex. They release the inhibitory neurotransmitter GABA to modulate and inhibit the deep cerebellar nuclei, sculpting the final cerebellar motor output[cite: 56]."
+    },
+    {
+        "id": 47,
+        "faculty": "Melissa Bloch Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Gene George",
+        "question": "A 38-year-old man with progressive chorea is diagnosed with Huntington's disease. His father developed the disease at age 50. What genetic phenomenon explains the earlier onset and increased severity of this trinucleotide repeat disease in successive generations?",
+        "options": [
+            "Pleiotropy",
+            "Anticipation",
+            "Locus heterogeneity",
+            "Incomplete penetrance",
+            "Genomic imprinting"
+        ],
+        "correct_answer": "Anticipation",
+        "explanation": "Huntington's disease exhibits anticipation. The CAG trinucleotide repeat tract in the HTT gene is unstable and tends to expand during gametogenesis (especially spermatogenesis), causing the disease to present at an earlier age and with greater severity in offspring[cite: 56]."
+    },
+    {
+        "id": 48,
+        "faculty": "Melissa Bloch Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Gene George",
+        "question": "The hyperkinetic choreiform movements seen in Huntington's disease are primarily due to the profound, progressive degeneration of which specific projection neurons within the striatum (caudate and putamen)?",
+        "options": [
+            "Dopaminergic neurons",
+            "Serotonergic neurons",
+            "GABAergic medium spiny neurons",
+            "Cholinergic interneurons",
+            "Glutamatergic pyramidal neurons"
+        ],
+        "correct_answer": "GABAergic medium spiny neurons",
+        "explanation": "The primary neuropathology in Huntington's disease is the selective degeneration and death of GABAergic medium spiny neurons in the striatum. This removes critical inhibitory input from the indirect pathway, leading to thalamic disinhibition and chorea[cite: 56]."
+    },
+    {
+        "id": 49,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Pharynx, Oral Cavity",
+        "question": "When a patient is asked to protrude their tongue, it deviates noticeably to the right side. This physical exam finding indicates a lower motor neuron lesion affecting which of the following cranial nerves?",
+        "options": [
+            "Left glossopharyngeal (CN IX)",
+            "Right vagus (CN X)",
+            "Left vagus (CN X)",
+            "Left hypoglossal (CN XII)",
+            "Right hypoglossal (CN XII)"
+        ],
+        "correct_answer": "Right hypoglossal (CN XII)",
+        "explanation": "The hypoglossal nerve (CN XII) innervates the genioglossus muscle, which protrudes the tongue. A unilateral lower motor neuron lesion paralyzes the ipsilateral muscle, causing the intact contralateral muscle to push the tongue to deviate *toward* the side of the lesion (the right)[cite: 56]."
+    },
+    {
+        "id": 50,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Pharynx, Oral Cavity",
+        "question": "Upon saying 'Ah', a patient's uvula deviates sharply to the left side, and the right side of the palate droops. This finding indicates a lesion of which cranial nerve?",
+        "options": [
+            "Left vagus (CN X)",
+            "Right hypoglossal (CN XII)",
+            "Left glossopharyngeal (CN IX)",
+            "Right facial (CN VII)",
+            "Right vagus (CN X)"
+        ],
+        "correct_answer": "Right vagus (CN X)",
+        "explanation": "The vagus nerve (CN X) innervates the levator veli palatini to elevate the palate. A unilateral lesion causes the palate to droop on the affected side. The intact contralateral muscles pull the uvula *away* from the side of the lesion (deviating left = right lesion)[cite: 56]."
+    },
+    {
+        "id": 51,
+        "faculty": "Timothy Louie",
+        "session": "B5: Movement Disorders",
+        "question": "A 65-year-old man presents with a resting 'pill-rolling' tremor, bradykinesia, and a shuffling gait that improves significantly with levodopa administration. His symptoms are primarily due to neuronal degeneration in the:",
+        "options": [
+            "Caudate nucleus",
+            "Subthalamic nucleus",
+            "Substantia nigra pars compacta",
+            "Globus pallidus internus",
+            "Cerebellar vermis"
+        ],
+        "correct_answer": "Substantia nigra pars compacta",
+        "explanation": "Parkinson's disease is a hypokinetic movement disorder caused by the progressive, idiopathic loss of dopaminergic neurons residing in the substantia nigra pars compacta, severely disrupting the basal ganglia motor loops[cite: 56]."
+    },
+    {
+        "id": 52,
+        "faculty": "Timothy Louie",
+        "session": "B5: Movement Disorders",
+        "question": "A 40-year-old woman complains of bilateral hand shaking when pouring water or writing. The tremor is absent when her hands are resting in her lap and it temporarily improves after she drinks a glass of wine. What is the most likely diagnosis?",
+        "options": [
+            "Parkinson's disease",
+            "Huntington's disease",
+            "Wilson disease",
+            "Essential tremor",
+            "Cerebellar intention tremor"
+        ],
+        "correct_answer": "Essential tremor",
+        "explanation": "Essential tremor is the most common action or postural tremor. It occurs during voluntary movements, is absent at rest, often has a strong familial component, and characteristically improves temporarily with alcohol consumption[cite: 56]."
+    },
+    {
+        "id": 53,
+        "faculty": "Timothy Louie",
+        "session": "B5: (REQUIRED) Neuropathy And EMG",
+        "question": "A 30-year-old presents with rapidly ascending weakness and areflexia following a diarrheal illness. A lumbar puncture is performed. Which of the following cerebrospinal fluid (CSF) findings is characteristic of Guillain-Barré Syndrome?",
+        "options": [
+            "Elevated WBC count with low protein",
+            "Low glucose with elevated WBC count",
+            "Multiple oligoclonal bands",
+            "Normal WBC count with markedly elevated protein",
+            "Elevated RBC count with xanthochromia"
+        ],
+        "correct_answer": "Normal WBC count with markedly elevated protein",
+        "explanation": "The hallmark CSF finding in Guillain-Barré Syndrome is albuminocytologic dissociation—meaning that the CSF protein levels are markedly elevated without a corresponding significant increase in white blood cells (pleocytosis)[cite: 56]."
+    },
+    {
+        "id": 54,
+        "faculty": "Timothy Louie",
+        "session": "B5: (REQUIRED) Neuropathy And EMG",
+        "question": "A 25-year-old presents with progressive distal leg weakness, high foot arches (pes cavus), and very thin calves ('stork legs'). Nerve conduction studies are significantly slowed. What hereditary neuropathy is most likely?",
+        "options": [
+            "Guillain-Barré syndrome",
+            "Charcot-Marie-Tooth disease",
+            "Diabetic peripheral neuropathy",
+            "Amyotrophic lateral sclerosis",
+            "Vitamin B12 deficiency"
+        ],
+        "correct_answer": "Charcot-Marie-Tooth disease",
+        "explanation": "Charcot-Marie-Tooth (CMT) disease is a hereditary motor and sensory demyelinating neuropathy classically characterized by progressive distal muscle atrophy ('stork legs') and pronounced foot deformities like pes cavus[cite: 56]."
+    },
+    {
+        "id": 55,
+        "faculty": "Danielle Stage",
+        "session": "B5: Developmental Assessment Of Children",
+        "question": "A pediatrician observes an infant successfully picking up a small Cheerio using a mature, fine pincer grasp (the tips of the thumb and index finger). At what typical age range is this specific fine motor milestone achieved?",
+        "options": [
+            "4 months",
+            "6 months",
+            "9 months",
+            "18 months",
+            "24 months"
+        ],
+        "correct_answer": "9 months",
+        "explanation": "According to normative developmental milestones, a child transitions from earlier, cruder grasps and typically develops a mature pincer grasp (using the tips of the fingers to pick up small objects) by 9 months of age[cite: 45]."
+    },
+    {
+        "id": 56,
+        "faculty": "Danielle Stage",
+        "session": "B5: Developmental Assessment Of Children",
+        "question": "The integration and disappearance of involuntary primitive reflexes is a key indicator of typical motor development. At what age does the palmar grasp reflex typically disappear?",
+        "options": [
+            "2 weeks",
+            "6 months",
+            "4 months",
+            "3 months",
+            "2 years"
+        ],
+        "correct_answer": "3 months",
+        "explanation": "Primitive reflexes disappear in a predictable sequence as higher cortical pathways myelinate. The palmar grasp reflex, present at birth, typically disappears by 3 months of age[cite: 45]."
+    },
+    {
+        "id": 57,
+        "faculty": "Jennifer Ross",
+        "session": "B5: Substance Abuse Disorder",
+        "question": "Genetic variations can predispose individuals to substance use and behavioral addictions. Research indicates that specific polymorphisms in the FOXN3 gene are associated with a higher risk for which of the following?",
+        "options": [
+            "Isolated opioid use disorder",
+            "Severe alcohol withdrawal delirium",
+            "Nicotine use and an increased likelihood of cannabis use",
+            "Methamphetamine-induced psychosis",
+            "Cocaine-related cardiac toxicity"
+        ],
+        "correct_answer": "Nicotine use and an increased likelihood of cannabis use",
+        "explanation": "Genetic variations in the FOXN3 gene (e.g., variant rs759364) have been specifically linked to shared biological pathways that increase vulnerability, associating with a higher risk of nicotine use and an increased likelihood of cannabis use[cite: 42]."
+    },
+    {
+        "id": 58,
+        "faculty": "Jennifer Ross",
+        "session": "B5: Substance Abuse Disorder",
+        "question": "Addiction leads to long-term epigenetic 'scars' on DNA and histones that alter brain cell functioning. Which specific epigenetic mechanism involves chemical tags that block specific genes, reducing their activity and potentially suppressing stress adaptation?",
+        "options": [
+            "Histone modification",
+            "Non-coding RNA interference",
+            "DNA methylation",
+            "Telomere shortening",
+            "Nonsense mutation"
+        ],
+        "correct_answer": "DNA methylation",
+        "explanation": "DNA methylation is an epigenetic mechanism where chemical tags are added to DNA, which blocks specific genes and reduces their activity. In addiction, drugs may use this mechanism to suppress genes responsible for stress adaptation, thereby increasing the risk of relapse[cite: 42]."
+    },
+    {
+        "id": 59,
+        "faculty": "Cam Ha Thai Tran",
+        "session": "B5: Blood Brain Barrier",
+        "question": "Within the architecture of the cerebral microcirculation, which specialized perivascular space surrounding penetrating arteries serves as a critical clearing route for interstitial solutes from the brain parenchyma?",
+        "options": [
+            "Subarachnoid space",
+            "Epidural space",
+            "Subdural space",
+            "Virchow-Robin space",
+            "Cisterna magna"
+        ],
+        "correct_answer": "Virchow-Robin space",
+        "explanation": "The Virchow-Robin space is a perivascular space that surrounds penetrating arteries as they enter the brain parenchyma. It serves as an essential anatomical pathway and clearing route for interstitial solutes and waste products, facilitating the brain's glymphatic clearance system[cite: 40]."
+    },
+    {
+        "id": 60,
+        "faculty": "Cam Ha Thai Tran",
+        "session": "B5: Blood Brain Barrier",
+        "question": "The blood-brain barrier relies on continuous tight junctions between endothelial cells. Which of the following intracellular scaffolding proteins is essential for anchoring transmembrane junctional proteins (like claudins) to the actin cytoskeleton?",
+        "options": [
+            "Zonula occludens (e.g., ZO-1)",
+            "Vascular endothelial-cadherin",
+            "Catenin",
+            "Connexin",
+            "Occludin"
+        ],
+        "correct_answer": "Zonula occludens (e.g., ZO-1)",
+        "explanation": "While claudins and occludin are the transmembrane proteins forming the seal of the tight junction, they are anchored intracellularly to the actin cytoskeleton by scaffolding proteins, primarily the Zonula occludens family (e.g., ZO-1)[cite: 40]."
+    },
+    {
+        "id": 61,
+        "faculty": "Joshua Fitzgerald",
+        "session": "B5: (Pre-Recorded Video) Child Development",
+        "question": "In Freud's theory of psychosexual development, which stage spans from approximately 5 or 6 years of age until the onset of puberty?",
+        "options": [
+            "Oral stage",
+            "Anal stage",
+            "Phallic stage",
+            "Latency stage",
+            "Genital stage"
+        ],
+        "correct_answer": "Latency stage",
+        "explanation": "Freud's stages of psychosexual development include the Oral (birth-1yr), Anal (1-3yrs), Phallic (3-5/6yrs), Latency (5 or 6 years to puberty), and Genital (puberty to adulthood) stages[cite: 44]."
+    },
+    {
+        "id": 62,
+        "faculty": "Joshua Fitzgerald",
+        "session": "B5: (Pre-Recorded Video) Child Development",
+        "question": "Emotion regulation capacity begins to develop in the context of the caregiver relationship. At what approximate age does an infant begin using social referencing, such as looking to a caregiver's facial expression to appraise a novel situation like the visual cliff?",
+        "options": [
+            "2-3 months",
+            "6-7 months",
+            "10-12 months",
+            "18-24 months",
+            "3 years"
+        ],
+        "correct_answer": "10-12 months",
+        "explanation": "Social referencing, the process by which an infant uses their caregiver's emotional expression to understand and navigate events in their environment (e.g., visual cliff experiments), typically begins at 10-12 months of age[cite: 44]."
+    },
+    {
+        "id": 63,
+        "faculty": "Joshua Fitzgerald",
+        "session": "B5: (Pre-Recorded Video) Adolescent Development",
+        "question": "During adolescence, the brain undergoes a second wave of proliferation and subsequent pruning to increase the efficiency of information processing. Approximately what percentage of synapses are pruned during this neurodevelopmental phase?",
+        "options": [
+            "5%",
+            "15%",
+            "25%",
+            "40%",
+            "50%"
+        ],
+        "correct_answer": "15%",
+        "explanation": "The adolescent brain undergoes a second wave of proliferation and pruning (occurring around age 11 in females and 12.5 in males), during which approximately 15% of synapses are pruned to create fewer but faster neural connections[cite: 39]."
+    },
+    {
+        "id": 64,
+        "faculty": "Joshua Fitzgerald",
+        "session": "B5: (Pre-Recorded Video) Adolescent Development",
+        "question": "In a study analyzing pre-adolescent and adolescent girls by Ferguson et al., baseline social media use was positively correlated with greater feelings of peer competition. At follow-up, this peer competition was directly correlated with an increase in which specific psychological outcome?",
+        "options": [
+            "Academic underachievement",
+            "Substance abuse initiation",
+            "Body dissatisfaction and eating disorder symptoms",
+            "Major depressive disorder",
+            "Oppositional defiant behaviors"
+        ],
+        "correct_answer": "Body dissatisfaction and eating disorder symptoms",
+        "explanation": "Ferguson et al. found that social media use in pre-adolescent and adolescent girls led to greater feelings of peer competition, which subsequently correlated directly with higher rates of body dissatisfaction and eating disorder symptoms at follow-up[cite: 39]."
+    },
+    {
+        "id": 65,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Development & Plasticity",
+        "question": "Failure of the cranial neuropore to close results in the fatal neural tube defect anencephaly. This severe developmental disruption most commonly occurs during which specific embryonic timeframe?",
+        "options": [
+            "Days 7 - 10",
+            "Days 14 - 17",
+            "Days 24 - 28",
+            "Weeks 8 - 12",
+            "Weeks 20 - 24"
+        ],
+        "correct_answer": "Days 24 - 28",
+        "explanation": "Primary neurulation—the folding and closure of the neural tube—occurs very early in embryonic development. The cranial and caudal neuropores typically close between days 24 and 28. Failure during this critical 4th-week window results in severe neural tube defects[cite: 56]."
+    },
+    {
+        "id": 66,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Development & Plasticity",
+        "question": "During embryonic development, the neural crest undergoes an epithelial-to-mesenchymal transition and migrates to form various structures. Which of the following specific cell types is derived entirely from the neural crest?",
+        "options": [
+            "Microglia",
+            "Ventral horn motor neurons",
+            "Schwann cells",
+            "Astrocytes",
+            "Ependymal cells"
+        ],
+        "correct_answer": "Schwann cells",
+        "explanation": "Neural crest cells form the components of the peripheral nervous system, including Schwann cells (which myelinate peripheral axons), dorsal root ganglia, autonomic ganglia, and melanocytes, whereas cells like astrocytes and ependymal cells derive from the neural tube[cite: 56]."
+    },
+    {
+        "id": 67,
+        "faculty": "Anayansi Lombardero",
+        "session": "B5: Behavioral Sleep Medicine",
+        "question": "In the Two-Process Model of Sleep Regulation, a specific endogenous neuromodulator is theorized to continuously accumulate during wakefulness, thereby increasing the homeostatic sleep drive (Process S). Which of the following is that molecule?",
+        "options": [
+            "Melatonin",
+            "Cortisol",
+            "Orexin",
+            "Adenosine",
+            "Dopamine"
+        ],
+        "correct_answer": "Adenosine",
+        "explanation": "Adenosine is thought to play a major role in sleep homeostasis (Process S). It accumulates in the brain during prolonged wakefulness, generating a sleep deficit that results in a compensatory increase in the intensity and duration of sleep[cite: 43]."
+    },
+    {
+        "id": 68,
+        "faculty": "Anayansi Lombardero",
+        "session": "B5: Behavioral Sleep Medicine",
+        "question": "According to the American Academy of Sleep Medicine guidelines, a comprehensive clinical assessment of insomnia must include a general medical/psychiatric questionnaire, a two-week sleep log, and which of the following specific subjective assessment tools at a minimum?",
+        "options": [
+            "Pittsburgh Sleep Quality Index",
+            "Dysfunctional Beliefs and Attitudes About Sleep Questionnaire",
+            "Epworth Sleepiness Scale",
+            "Insomnia Severity Index",
+            "Polysomnography"
+        ],
+        "correct_answer": "Epworth Sleepiness Scale",
+        "explanation": "The AASM guidelines mandate that at a minimum, the assessment of insomnia must include a general medical/psychiatric questionnaire to identify comorbidities, a two-week sleep log, and the Epworth Sleepiness Scale[cite: 43]."
+    },
+    {
+        "id": 69,
+        "faculty": "Anayansi Lombardero",
+        "session": "B5: Biopsychosocial Aspects Of Pain",
+        "question": "A chronic back pain patient frequently reports thoughts such as, 'This pain is terrible, it's never going to get any better, and it's completely ruining my life.' In the biopsychosocial model, this maladaptive cognitive pattern, which predicts worse outcomes, is best termed:",
+        "options": [
+            "Malingering",
+            "Somatization",
+            "Catastrophizing",
+            "Secondary gain",
+            "Alexithymia"
+        ],
+        "correct_answer": "Catastrophizing",
+        "explanation": "Pain catastrophizing is a negative cognitive-affective response characterized by the magnification of the threat, severe rumination, and profound feelings of helplessness regarding the pain, which strongly predicts increased severity and disability[cite: 56]."
+    },
+    {
+        "id": 70,
+        "faculty": "Anayansi Lombardero",
+        "session": "B5: Biopsychosocial Aspects Of Pain",
+        "question": "A patient with chronic pain avoids physical activity because it reduces their immediate fear and pain. Over time, this avoidance leads to physical deconditioning, which is maintained by which specific psychological principle of negative reinforcement?",
+        "options": [
+            "Classical conditioning",
+            "Observational learning",
+            "Operant conditioning",
+            "Cognitive dissonance",
+            "Habituation"
+        ],
+        "correct_answer": "Operant conditioning",
+        "explanation": "The avoidance of physical activity because it successfully removes an unpleasant stimulus (fear or pain) is a classic example of negative reinforcement, which is a core mechanism of operant conditioning that perpetuates chronic pain disability[cite: 56]."
+    },
+    {
+        "id": 71,
+        "faculty": "Clare Bajamundi-Plyler",
+        "session": "B5: (Pre-Recorded Video) Emotions",
+        "question": "Following bilateral damage to the medial temporal lobes due to herpes simplex encephalitis, a patient displays a profound lack of fear, an urge to put objects into his mouth (hyperorality), and highly inappropriate hypersexual behavior. Destruction of which structure causes this syndrome?",
+        "options": [
+            "Hippocampus",
+            "Cingulate gyrus",
+            "Amygdala",
+            "Mammillary bodies",
+            "Prefrontal cortex"
+        ],
+        "correct_answer": "Amygdala",
+        "explanation": "Klüver-Bucy syndrome is characterized by placidity (loss of fear), hyperorality, hypersexuality, and visual agnosia. It is classically caused by bilateral destruction of the anterior temporal lobes, specifically the amygdala[cite: 56]."
+    },
+    {
+        "id": 72,
+        "faculty": "Clare Bajamundi-Plyler",
+        "session": "B5: (Pre-Recorded Video) Emotions",
+        "question": "The Papez circuit is a fundamental neural pathway involved in emotional processing and memory consolidation. Within this specific circuit, which of the following structures projects directly to the anterior thalamic nucleus?",
+        "options": [
+            "Amygdala",
+            "Hippocampus",
+            "Mammillary bodies",
+            "Cingulate gyrus",
+            "Prefrontal cortex"
+        ],
+        "correct_answer": "Mammillary bodies",
+        "explanation": "In the Papez circuit, the hippocampus projects via the fornix to the mammillary bodies, and the mammillary bodies subsequently project directly to the anterior thalamic nucleus via the mammillothalamic tract[cite: 56]."
+    },
+    {
+        "id": 73,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Regeneration",
+        "question": "Following a severe crush injury to a peripheral nerve, the axon segment distal to the injury site rapidly breaks down and is cleared by macrophages to create a permissive environment. This active, programmed degeneration process is called:",
+        "options": [
+            "Chromatolysis",
+            "Transneuronal degeneration",
+            "Excitotoxicity",
+            "Wallerian degeneration",
+            "Apoptosis"
+        ],
+        "correct_answer": "Wallerian degeneration",
+        "explanation": "Wallerian degeneration is the programmed, active clearance of the distal axon segment and myelin debris following nerve transection or severe injury, paving the way for subsequent axonal regeneration[cite: 56]."
+    },
+    {
+        "id": 74,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Regeneration",
+        "question": "Following axonal transection, the neuronal cell body undergoes a reparative reaction characterized by swelling, movement of the nucleus to the periphery, and dispersion of the Nissl substance. This cellular reaction is termed:",
+        "options": [
+            "Wallerian degeneration",
+            "Apoptosis",
+            "Necrosis",
+            "Chromatolysis",
+            "Gliosis"
+        ],
+        "correct_answer": "Chromatolysis",
+        "explanation": "Chromatolysis reflects the neuronal cell body's massive upregulation of protein synthesis required to attempt axon regeneration after an injury, characterized histologically by the dispersion of Nissl bodies (rough ER) and soma swelling[cite: 56]."
+    },
+    {
+        "id": 75,
+        "faculty": "Sarah Anderson",
+        "session": "B5: (Pre-Recorded Video) Cognition And Language",
+        "question": "A patient suffers a focal stroke that completely spares primary sensory and motor functions but damages the right temporal association cortex. Based on functional specialization, this patient is most likely to exhibit which specific deficit?",
+        "options": [
+            "Difficulty retrieving the name of a recognized object",
+            "Right-left disorientation and finger agnosia",
+            "Inability to recognize and identify familiar faces",
+            "Inability to formulate grammatically correct sentences",
+            "Contralateral neglect of the left visual field"
+        ],
+        "correct_answer": "Inability to recognize and identify familiar faces",
+        "explanation": "The right temporal association cortex is critical for recognizing and identifying complex stimuli. Damage to this specific area frequently results in prosopagnosia (the inability to recognize faces) or other forms of object agnosia[cite: 41]."
+    },
+    {
+        "id": 76,
+        "faculty": "Sarah Anderson",
+        "session": "B5: (Pre-Recorded Video) Cognition And Language",
+        "question": "A patient presents with Gerstmann's Syndrome, manifesting as sub-clinical defects in the spatial distribution of attention including right-left confusion, finger agnosia, acalculia, and agraphia. This constellation of symptoms is highly localized to a lesion in which cortical lobe?",
+        "options": [
+            "Left frontal lobe",
+            "Right temporal lobe",
+            "Right parietal lobe",
+            "Left parietal lobe",
+            "Ventromedial prefrontal cortex"
+        ],
+        "correct_answer": "Left parietal lobe",
+        "explanation": "Gerstmann's syndrome (finger agnosia, right-left confusion, acalculia, agraphia) is classically caused by a lesion in the dominant (usually left) parietal cortex, specifically the angular gyrus[cite: 41]."
+    },
+    {
+        "id": 77,
+        "faculty": "Sarah Anderson",
+        "session": "B5: (Pre-Recorded Video) Cognition And Language",
+        "question": "A patient demonstrates fluent speech and intact language comprehension but is severely impaired in their ability to repeat words verbatim. This presentation is characteristic of conduction aphasia, which is a disconnection syndrome caused by damage to which specific pathway?",
+        "options": [
+            "Corpus callosum",
+            "Uncinate fasciculus",
+            "Arcuate fasciculus",
+            "Internal capsule",
+            "Medial longitudinal fasciculus"
+        ],
+        "correct_answer": "Arcuate fasciculus",
+        "explanation": "Conduction aphasia is a classic disconnection syndrome resulting from damage to the arcuate fasciculus, the pathway connecting receptive temporal regions (Wernicke's area) to expressive frontal regions (Broca's area), leading to an isolated impairment in verbatim repetition[cite: 41]."
+    },
+    {
+        "id": 78,
+        "faculty": "Lee Gerwitz",
+        "session": "B5: Multiple Sclerosis Lumbar Puncture",
+        "question": "When performing cerebrospinal fluid (CSF) analysis to assist in the diagnosis of Multiple Sclerosis, the presence of which of the following specific findings is considered highly supportive of the disease?",
+        "options": [
+            "Markedly decreased glucose concentration",
+            "Elevated opening pressure >25 cm H2O",
+            "Oligoclonal bands",
+            "Xanthochromia",
+            "Polymorphonuclear pleocytosis"
+        ],
+        "correct_answer": "Oligoclonal bands",
+        "explanation": "The immunologic hallmark found in the CSF of patients with Multiple Sclerosis is the presence of oligoclonal bands (increased IgG production intrathecally) that are absent in the serum[cite: 54]."
+    },
+    {
+        "id": 79,
+        "faculty": "Lee Gerwitz",
+        "session": "B5: Multiple Sclerosis Lumbar Puncture",
+        "question": "According to the 2017 McDonald Criteria for diagnosing Multiple Sclerosis, a patient presenting with a typical clinically isolated syndrome (CIS) requires additional objective clinical or MRI evidence demonstrating dissemination of lesions in space (DIS) and what other dimension?",
+        "options": [
+            "Severity",
+            "Size",
+            "Time",
+            "Enhancement",
+            "Volume"
+        ],
+        "correct_answer": "Time",
+        "explanation": "The diagnosis of Multiple Sclerosis under the McDonald Criteria hinges on demonstrating objective evidence that CNS lesions are disseminated in space (DIS) and disseminated in time (DIT)[cite: 54]."
+    },
+    {
+        "id": 80,
+        "faculty": "Lee Gerwitz",
+        "session": "B5: Multiple Sclerosis Lumbar Puncture",
+        "question": "To perform a lumbar puncture safely and avoid damaging the spinal cord, the needle is inserted into the lumbar cistern below the termination of the conus medullaris. In an adult, between which of the following vertebral spinous processes should the spinal needle be inserted?",
+        "options": [
+            "T12 and L1",
+            "L1 and L2",
+            "L3 and L4",
+            "S1 and S2",
+            "C7 and T1"
+        ],
+        "correct_answer": "L3 and L4",
+        "explanation": "Because the adult spinal cord typically terminates around L1 or L2, a lumbar puncture is safely performed lower down, typically at the L3/L4 or L4/L5 interspace, where the needle enters the fluid-filled subarachnoid space containing the cauda equina[cite: 56]."
+    },
+    {
+        "id": 81,
+        "faculty": "Melissa Bloch",
+        "session": "B5: (Recorded Lecture) Epilepsy, Brain Tumors, CNS Infections",
+        "question": "A 55-year-old man with a cerebral tumor is found to have a highly malignant, rapidly growing mass that exhibits a distinctive ring-like enhancement and prominently crosses the midline via the corpus callosum. Which of the following is the most likely diagnosis?",
+        "options": [
+            "Meningioma",
+            "Oligodendroglioma",
+            "Glioblastoma multiforme",
+            "Astrocytoma Grade 2",
+            "Ependymoma"
+        ],
+        "correct_answer": "Glioblastoma multiforme",
+        "explanation": "Glioblastoma Multiforme (GBM) is a highly aggressive Grade 4 astrocytoma. It accounts for 50-55% of all cerebral gliomas and typically presents with ring-like enhancement on MRI, often forming a 'butterfly' shape as it crosses the corpus callosum[cite: 49]."
+    },
+    {
+        "id": 82,
+        "faculty": "Melissa Bloch",
+        "session": "B5: (Recorded Lecture) Epilepsy, Brain Tumors, CNS Infections",
+        "question": "A patient presents with a fever, severe headache, and neck stiffness. A lumbar puncture is performed. Which of the following cerebrospinal fluid (CSF) profiles is classic for Acute Bacterial Meningitis?",
+        "options": [
+            "Clear appearance, normal glucose, and lymphocytic predominance",
+            "Turbid appearance, glucose <2.2 mmol/L, and >500 WCC with 90% PMNs",
+            "Clear appearance, very high glucose, and 0 white blood cells",
+            "Turbid appearance, normal glucose, and elevated eosinophils",
+            "Normal appearance, elevated protein, and presence of oligoclonal bands"
+        ],
+        "correct_answer": "Turbid appearance, glucose <2.2 mmol/L, and >500 WCC with 90% PMNs",
+        "explanation": "The classic CSF profile for bacterial meningitis includes a turbid appearance, elevated pressure (>30 cmH20), high protein (>1 g/L), very low glucose (<2.2 mmol/L or CSF:Serum ratio <0.4), and a massive white cell count (>500) that is 90% polymorphonuclear leukocytes (PMNs)[cite: 47]."
+    },
+    {
+        "id": 83,
+        "faculty": "Melissa Bloch",
+        "session": "B5: (Recorded Lecture) Epilepsy, Brain Tumors, CNS Infections",
+        "question": "Under previous terminology, a seizure that originated in one localized area of the brain but then rapidly spread to engage bilaterally distributed networks, resulting in a convulsion, was known by which of the following terms?",
+        "options": [
+            "Complex partial seizure",
+            "Primary generalized seizure",
+            "Typical absence seizure",
+            "Secondarily generalized seizure",
+            "Myoclonic seizure"
+        ],
+        "correct_answer": "Secondarily generalized seizure",
+        "explanation": "In older nomenclature, a focal seizure that evolved to engage both hemispheres and cause a bilateral convulsion was called a 'secondarily generalized seizure'. In the 2016 ILAE classification scheme, this is now termed a 'focal seizure evolving to a bilateral convulsive seizure'[cite: 48]."
+    },
+    {
+        "id": 84,
+        "faculty": "Melissa Bloch",
+        "session": "B5: (Recorded Lecture) Epilepsy, Brain Tumors, CNS Infections",
+        "question": "A 24-year-old woman is diagnosed with a brain abscess after complaining of the 'worst headache of her life.' Unlike meningitis, patients with brain abscesses usually lack signs of systemic infection like fever and chills. Which of the following organisms is a common cause of this condition?",
+        "options": [
+            "Streptococcus Viridans",
+            "Neisseria meningitidis",
+            "Echovirus",
+            "Treponema pallidum",
+            "Borrelia burgdorferi"
+        ],
+        "correct_answer": "Streptococcus Viridans",
+        "explanation": "Brain abscesses typically present with headaches and focal neurological deficits, but often lack systemic signs like fever or chills. Common causative organisms for a brain abscess include Streptococcus Viridans and Staphylococcus Aureus[cite: 47]."
+    },
+    {
+        "id": 85,
+        "faculty": "Lali Sekhon",
+        "session": "B5: Spinal Cord Trauma Brain Trauma",
+        "question": "During the initial assessment of a comatose head trauma patient, a physician determines the Glasgow Coma Scale (GCS) score. If the patient responds to a central painful stimulus by exhibiting abnormal extension (decerebrate posturing), what is the appropriate motor score?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "correct_answer": "2",
+        "explanation": "On the motor component of the Glasgow Coma Scale, a score of 1 is flaccid, 2 is abnormal extension (decerebrate posturing), 3 is abnormal flexion (decorticate posturing), 4 is withdrawal, 5 is localizing, and 6 is obeying commands[cite: 52]."
+    },
+    {
+        "id": 86,
+        "faculty": "Lali Sekhon",
+        "session": "B5: Spinal Cord Trauma Brain Trauma",
+        "question": "In the critical care management of severe traumatic brain injury, the primary goal is to maintain adequate perfusion to the injured brain. Treatment protocols recommend maintaining the Cerebral Perfusion Pressure (CPP) at approximately what target level?",
+        "options": [
+            "40 mmHg",
+            "50 mmHg",
+            "70 mmHg",
+            "90 mmHg",
+            "120 mmHg"
+        ],
+        "correct_answer": "70 mmHg",
+        "explanation": "To prevent secondary brain injury from ischemia, the Cerebral Perfusion Pressure (CPP), which is mathematically derived by subtracting ICP from the Mean Arterial Pressure (MAP), should be maintained at a target of approximately 70 mmHg (or generally >60 mmHg)[cite: 52]."
+    },
+    {
+        "id": 87,
+        "faculty": "Lali Sekhon",
+        "session": "B5: Spinal Cord Trauma Brain Trauma",
+        "question": "An older patient with cervical stenosis suffers an acute hyperextension injury. The resulting incomplete spinal cord injury presents with disproportionately greater motor weakness in the upper extremities compared to the lower extremities. Which specific syndrome does this describe?",
+        "options": [
+            "Anterior cord syndrome",
+            "Brown-Séquard syndrome",
+            "Central cord syndrome",
+            "Posterior cord syndrome",
+            "Cauda equina syndrome"
+        ],
+        "correct_answer": "Central cord syndrome",
+        "explanation": "Central cord syndrome is the most common incomplete cord syndrome. It classically occurs in older patients with cervical stenosis after an acute hyperextension injury. Because the cervical motor tracts are located more medially within the cord, damage to the central gray and inner white matter causes significantly more weakness in the arms/hands than in the legs[cite: 53]."
+    },
+    {
+        "id": 88,
+        "faculty": "Nicole Jacobs; Kelsey Gipe",
+        "session": "B5: (REQUIRED) Professionalism in Social Media",
+        "question": "A medical student posts a description of an interesting case on a private Facebook group, omitting the patient's name but including the exact date of admission and the specific hospital where the patient was treated. Under medical professionalism and privacy laws, this action primarily violates the core tenets of:",
+        "options": [
+            "The Hippocratic Oath",
+            "The Stark Law",
+            "The EMTALA regulations",
+            "The HIPAA Privacy Rule",
+            "The Affordable Care Act"
+        ],
+        "correct_answer": "The HIPAA Privacy Rule",
+        "explanation": "Under the HIPAA Privacy Rule, dates of admission/discharge and facility locations are considered Protected Health Information (PHI). Including these details, even without a name, makes the patient potentially identifiable and constitutes a strict HIPAA violation[cite: 56]."
+    },
+    {
+        "id": 89,
+        "faculty": "Nicole Jacobs; Kelsey Gipe",
+        "session": "B5: (REQUIRED) Professionalism in Social Media",
+        "question": "A patient sends a 'friend' request to their attending physician on a personal social media platform. According to professional medical society guidelines regarding digital professionalism, what is the most appropriate action for the physician to take?",
+        "options": [
+            "Accept if they are a long-term patient",
+            "Accept but restrict the patient from viewing personal photos",
+            "Decline to maintain strict professional boundaries",
+            "Accept only if the patient initiated the request independently",
+            "Create a separate personal profile to accept the request anonymously"
+        ],
+        "correct_answer": "Decline to maintain strict professional boundaries",
+        "explanation": "Professional guidelines strongly advise against mixing personal and professional relationships on social media. Physicians should decline personal friend requests from patients to protect patient privacy, prevent conflicts of interest, and maintain clear professional boundaries[cite: 56]."
+    },
+    {
+        "id": 90,
+        "faculty": "Jon Artz",
+        "session": "B5: Memory/Dementias/Alzheimer's",
+        "question": "Alzheimer's disease is characterized by profound cholinergic deficits that contribute to early memory loss. The neuronal death responsible for this massive reduction (80-90%) in presynaptic acetylcholine production primarily occurs in which specific structure?",
+        "options": [
+            "Substantia nigra pars compacta",
+            "Locus coeruleus",
+            "Nucleus Basalis of Meynert",
+            "Ventral tegmental area",
+            "Raphe nuclei"
+        ],
+        "correct_answer": "Nucleus Basalis of Meynert",
+        "explanation": "Cholinergic abnormalities play a central role in the cognitive decline of Alzheimer's disease. Neuronal death and dysfunction in the basal forebrain, specifically the Nucleus Basalis of Meynert, leads to a severe reduction in choline acetyltransferase (ChAT) and an 80-90% decrease in acetylcholine production in affected cortical regions[cite: 51]."
+    },
+    {
+        "id": 91,
+        "faculty": "Jon Artz",
+        "session": "B5: Memory/Dementias/Alzheimer's",
+        "question": "Within the complex architecture of the hippocampus, learning and memory formation rely on distinct anatomical subfields. Which specific region of the cornu ammonis (CA) has attracted major attention for its highly specific role in the rapid encoding of new memories?",
+        "options": [
+            "CA1 region",
+            "CA2 region",
+            "CA3 region",
+            "CA4 region",
+            "Dentate gyrus"
+        ],
+        "correct_answer": "CA3 region",
+        "explanation": "The hippocampus is anatomically and functionally differentiated into distinct subfields. The CA3 region specifically has attracted major attention for its critical role in the rapid encoding of memory processes, as well as its unique susceptibility to seizures and neurodegeneration[cite: 51]."
+    },
+    {
+        "id": 92,
+        "faculty": "Jon Artz",
+        "session": "B5: Memory/Dementias/Alzheimer's",
+        "question": "A patient presents with a rapidly progressive dementia, severe myoclonus, and rigidity over the course of three months. An EEG reveals pseudo-periodic sharp wave complexes of 1 Hertz. The most definitive cerebrospinal fluid (CSF) biomarker to support a diagnosis of sporadic Creutzfeldt-Jakob Disease (CJD) in this patient is an elevated level of:",
+        "options": [
+            "Tau protein",
+            "Beta-amyloid 42",
+            "14-3-3 protein",
+            "Oligoclonal bands",
+            "Alpha-synuclein"
+        ],
+        "correct_answer": "14-3-3 protein",
+        "explanation": "Creutzfeldt-Jakob Disease (CJD) is a rapidly progressive prion disease. The classic clinical presentation includes dementia, myoclonia, and a characteristic EEG pattern. In the cerebrospinal fluid, an elevated level of the 14-3-3 protein is a highly specific biomarker supporting the diagnosis of sporadic CJD[cite: 51]."
+    },
+    {
+        "id": 93,
+        "faculty": "Carl Sievert",
+        "session": "B5: Cranial Nerves",
+        "question": "When performing the corneal reflex test, touching a wisp of cotton to the surface of the eye elicits a bilateral blink response. Which specific branch of a cranial nerve provides the afferent sensory limb for this protective reflex?",
+        "options": [
+            "Optic nerve (CN II)",
+            "Maxillary division of the trigeminal nerve (V2)",
+            "Ophthalmic division of the trigeminal nerve (V1)",
+            "Facial nerve (CN VII)",
+            "Oculomotor nerve (CN III)"
+        ],
+        "correct_answer": "Ophthalmic division of the trigeminal nerve (V1)",
+        "explanation": "The corneal reflex is a protective mechanism. It depends on the ophthalmic division of the trigeminal nerve (V1) to detect the tactile stimulus (afferent sensory limb) and the facial nerve (CN VII) to contract the orbicularis oculi muscle and cause the blink (efferent motor limb)[cite: 56]."
+    },
+    {
+        "id": 94,
+        "faculty": "Sarah Lopez; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference - Josh Burgundy",
+        "question": "A college student presents to the emergency department with a high fever, severe headache, photophobia, and a positive Brudzinski's sign upon neck flexion. This constellation of clinical findings is the classic hallmark of which acute condition?",
+        "options": [
+            "Brain abscess",
+            "Subdural hematoma",
+            "Acute meningitis",
+            "Migraine with aura",
+            "Ischemic stroke"
+        ],
+        "correct_answer": "Acute meningitis",
+        "explanation": "The classic meningitic triad consists of fever, nuchal rigidity (indicated by positive Brudzinski or Kernig signs), and altered mental status or severe headache/photophobia. This presentation strongly warrants an immediate workup for acute meningitis[cite: 56]."
+    },
+    {
+        "id": 95,
+        "faculty": "Sarah Lopez; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference - Josh Burgundy",
+        "question": "Prior to performing a diagnostic lumbar puncture on a patient with suspected meningitis, the physician performs a fundoscopic exam and identifies severe papilledema. Why is a lumbar puncture strictly contraindicated at this precise moment?",
+        "options": [
+            "Risk of causing an epidural hematoma",
+            "Risk of precipitating a tonic-clonic seizure",
+            "Risk of introducing skin bacteria into the CNS",
+            "Risk of fatal brain herniation",
+            "Risk of severe post-dural puncture headache"
+        ],
+        "correct_answer": "Risk of fatal brain herniation",
+        "explanation": "Papilledema is a clinical sign of severely increased intracranial pressure. If a lumbar puncture is performed, the rapid removal of CSF from the lumbar cistern creates a sudden pressure gradient, drawing the brain downward and carrying a high risk of fatal transtentorial or tonsillar herniation[cite: 56]."
+    },
+    {
+        "id": 96,
+        "faculty": "Colin Nguyen; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Ben Walken",
+        "question": "A patient presents with sharp, shooting, electrical pain that radiates from his lower back, down the posterior aspect of his right leg, and into his foot. This classic presentation, often termed 'sciatica,' is most consistent with the mechanical compression of which structure?",
+        "options": [
+            "A spinal cord segment",
+            "A peripheral nerve plexus",
+            "A spinal nerve root",
+            "The dorsal columns",
+            "The sympathetic chain ganglia"
+        ],
+        "correct_answer": "A spinal nerve root",
+        "explanation": "Radiculopathy (sciatica) is characterized by sharp, shooting pain radiating along a specific dermatome. It is typically caused by a herniated intervertebral disc mechanically compressing and inflaming a spinal nerve root as it exits the intervertebral foramen[cite: 56]."
+    },
+    {
+        "id": 97,
+        "faculty": "Colin Nguyen; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Ben Walken",
+        "question": "To evaluate a patient for a suspected L5/S1 lumbosacral radiculopathy, the clinician has the supine patient keep their knee fully extended while the clinician passively lifts the leg upwards. What is the clinical name for this specific physical exam maneuver?",
+        "options": [
+            "Kernig's sign",
+            "Brudzinski's sign",
+            "Straight leg raise test",
+            "Dix-Hallpike maneuver",
+            "Romberg test"
+        ],
+        "correct_answer": "Straight leg raise test",
+        "explanation": "The straight leg raise test is utilized to place tension on the lower lumbosacral nerve roots (L5, S1) and the sciatic nerve. Eliciting radiating pain down the leg between 30 and 70 degrees of elevation is highly sensitive for lumbosacral nerve root compression[cite: 56]."
+    },
+    {
+        "id": 98,
+        "faculty": "Marie Meservy",
+        "session": "B5: (REQUIRED) Neuro Imaging MRIs, CTs",
+        "question": "A patient with suspected head trauma arrives at the emergency department comatose. To rapidly and accurately rule out a life-threatening acute intracranial hemorrhage, which of the following imaging modalities is considered the definitive gold standard for this initial evaluation?",
+        "options": [
+            "Non-contrast CT of the head",
+            "Contrast-enhanced MRI of the brain",
+            "Positron emission tomography (PET)",
+            "Functional MRI (fMRI)",
+            "Cerebral angiography"
+        ],
+        "correct_answer": "Non-contrast CT of the head",
+        "explanation": "In the acute trauma setting, a non-contrast head CT is the fastest, most widely available, and highly sensitive imaging modality for detecting acute intracranial hemorrhage, which appears distinctly hyperdense (white) against the brain parenchyma[cite: 46]."
+    },
+    {
+        "id": 99,
+        "faculty": "Marie Meservy",
+        "session": "B5: (REQUIRED) Neuro Imaging MRIs, CTs",
+        "question": "A crucial structure that anatomically separates the cerebral hemispheres from the cerebellum along the horizontal coronal plane, creating the incisura through which uncal herniation can occur, is the:",
+        "options": [
+            "Falx cerebri",
+            "Falx cerebelli",
+            "Tentorium cerebelli",
+            "Diaphragma sellae",
+            "Arachnoid granulations"
+        ],
+        "correct_answer": "Tentorium cerebelli",
+        "explanation": "The tentorium cerebelli is a horizontal reflection of the dura mater that separates the cerebrum from the cerebellum. The opening within it, the tentorial incisura (or notch), is the precise location where transtentorial (uncal) herniation occurs when there is severe supratentorial mass effect[cite: 46]."
+    }
+]

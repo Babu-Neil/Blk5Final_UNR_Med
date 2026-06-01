@@ -1,0 +1,1487 @@
+[
+    {
+        "id": 1,
+        "faculty": "Thomas Gould",
+        "session": "B5: Neurohistology Review",
+        "question": "In an H&E stain of a spinal cord anterior horn cell, deeply basophilic, granular clumps are observed within the soma and proximal dendrites, but are noticeably absent from the axon hillock and axon. These structures, historically termed Nissl bodies, primarily correspond to a high concentration of which of the following cellular organelles?",
+        "options": [
+            "Smooth endoplasmic reticulum",
+            "Mitochondria",
+            "Rough endoplasmic reticulum",
+            "Golgi apparatus",
+            "Lysosomes"
+        ],
+        "correct_answer": "Rough endoplasmic reticulum",
+        "explanation": "Nissl bodies (or Nissl substance) are large granular bodies found in neurons. They are highly basophilic (stain dark blue/purple with hematoxylin) because they consist of dense arrays of rough endoplasmic reticulum and free ribosomes. This reflects the neuron's massive requirement for protein synthesis. They are characteristically absent from the axon hillock and the axon itself."
+    },
+    {
+        "id": 2,
+        "faculty": "Robert Renden",
+        "session": "B5: (REQUIRED) Neurotransmission 1 And 2",
+        "question": "Unlike small-molecule neurotransmitters which are synthesized locally at the presynaptic terminal, neuropeptides require distinct cellular machinery for synthesis. Which of the following accurately describes the primary site of synthesis and the mode of transport for neuropeptides?",
+        "options": [
+            "Synthesized in the axon terminal and transported via slow anterograde transport",
+            "Synthesized in the neuronal soma and transported via fast anterograde axonal transport",
+            "Synthesized by adjacent astrocytes and transported via gap junctions",
+            "Synthesized in the synaptic cleft by extracellular enzymes",
+            "Synthesized in the dendritic spines and transported via retrograde transport"
+        ],
+        "correct_answer": "Synthesized in the neuronal soma and transported via fast anterograde axonal transport",
+        "explanation": "Neuropeptides are relatively large molecules that must be synthesized by the rough endoplasmic reticulum and packaged by the Golgi apparatus, which are located exclusively in the neuronal cell body (soma). They are packaged into large dense-core vesicles and transported down the axon to the terminal via fast anterograde axonal transport along microtubules. Small-molecule transmitters, in contrast, are synthesized locally in the terminal."
+    },
+    {
+        "id": 3,
+        "faculty": "Robert Renden",
+        "session": "B5: (REQUIRED) Neurotransmission 1 And 2",
+        "question": "The fusion of synaptic vesicles with the presynaptic plasma membrane is mediated by the SNARE complex. Which of the following proteins acts as the primary 'v-SNARE' (vesicle-SNARE), physically anchored in the membrane of the synaptic vesicle itself?",
+        "options": [
+            "Syntaxin",
+            "SNAP-25",
+            "Synaptobrevin",
+            "Synaptotagmin",
+            "Clathrin"
+        ],
+        "correct_answer": "Synaptobrevin",
+        "explanation": "Synaptobrevin (also known as VAMP) is a v-SNARE integrated directly into the membrane of the synaptic vesicle. It interacts with the t-SNAREs (target-SNAREs) Syntaxin and SNAP-25, which are located on the presynaptic plasma membrane, to form the tight SNARE complex that pulls the two membranes together for fusion. Synaptotagmin is the calcium sensor, not a SNARE protein."
+    },
+    {
+        "id": 4,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Superficial Face",
+        "question": "The facial nerve (CN VII) emerges from the stylomastoid foramen and divides into several terminal branches to supply the muscles of facial expression. Which specific branch of the facial nerve courses superiorly to innervate the frontalis and orbicularis oculi muscles?",
+        "options": [
+            "Zygomatic branch",
+            "Temporal branch",
+            "Buccal branch",
+            "Marginal mandibular branch",
+            "Cervical branch"
+        ],
+        "correct_answer": "Temporal branch",
+        "explanation": "The terminal branches of the facial nerve are the temporal, zygomatic, buccal, marginal mandibular, and cervical. The temporal branch courses superiorly over the zygomatic arch to innervate the frontalis, the superior portion of the orbicularis oculi, and the corrugator supercilii muscles."
+    },
+    {
+        "id": 5,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Superficial Face",
+        "question": "An infection in the scalp rapidly spreads across the top of the head, causing significant swelling. The infection is most likely spreading through which of the following specific histological layers, often referred to clinically as the 'danger space'?",
+        "options": [
+            "Skin",
+            "Subcutaneous connective tissue",
+            "Epicranial aponeurosis",
+            "Loose areolar connective tissue",
+            "Pericranium"
+        ],
+        "correct_answer": "Loose areolar connective tissue",
+        "explanation": "The scalp is composed of five layers (SCALP: Skin, Connective tissue, Aponeurosis, Loose areolar tissue, Pericranium). The loose areolar connective tissue layer is known as the 'danger space' because its loose structural nature provides little resistance, allowing blood and purulent infections to easily and rapidly spread across the entire calvaria."
+    },
+    {
+        "id": 6,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy Infratemporal Fossa",
+        "question": "During dissection of the infratemporal fossa, a nerve is observed splitting to encircle the middle meningeal artery just before the artery enters the foramen spinosum. Which of the following nerves exhibits this specific anatomical relationship?",
+        "options": [
+            "Chorda tympani",
+            "Lingual nerve",
+            "Auriculotemporal nerve",
+            "Inferior alveolar nerve",
+            "Buccal nerve"
+        ],
+        "correct_answer": "Auriculotemporal nerve",
+        "explanation": "The auriculotemporal nerve, a branch of the mandibular division of the trigeminal nerve (CN V3), classically splits into two roots that encircle the middle meningeal artery before reforming into a single nerve. It then courses posteriorly to supply sensory innervation to the TMJ, auricle, and temporal region."
+    },
+    {
+        "id": 7,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy Infratemporal Fossa",
+        "question": "The lateral pterygoid muscle plays a key role in the movements of the temporomandibular joint (TMJ). Unlike the other muscles of mastication, the superior head of the lateral pterygoid possesses a highly unique insertion directly onto which of the following structures?",
+        "options": [
+            "The medial surface of the mandibular ramus",
+            "The coronoid process of the mandible",
+            "The articular disc of the temporomandibular joint",
+            "The angle of the mandible",
+            "The mastoid process of the temporal bone"
+        ],
+        "correct_answer": "The articular disc of the temporomandibular joint",
+        "explanation": "While the inferior head of the lateral pterygoid inserts into the pterygoid fovea on the neck of the mandible, the superior head is unique because a significant portion of its fibers insert directly into the joint capsule and the articular disc of the TMJ, allowing it to pull the disc forward during jaw opening."
+    },
+    {
+        "id": 8,
+        "faculty": "Thomas Gould",
+        "session": "B5: Neuromuscular Junction",
+        "question": "In a research laboratory, a specific neurotoxin is utilized to irreversibly bind to and block the alpha subunits of postsynaptic nicotinic acetylcholine receptors at the neuromuscular junction, leading to flaccid paralysis. Which of the following toxins possesses this specific mechanism of action?",
+        "options": [
+            "Botulinum toxin",
+            "Tetanus toxin",
+            "Alpha-bungarotoxin",
+            "Tetrodotoxin",
+            "Sarin gas"
+        ],
+        "correct_answer": "Alpha-bungarotoxin",
+        "explanation": "Alpha-bungarotoxin (derived from the venom of the banded krait snake) specifically, competitively, and irreversibly binds to the alpha subunits of the postsynaptic nicotinic acetylcholine receptors at the neuromuscular junction, preventing ACh binding and causing flaccid paralysis."
+    },
+    {
+        "id": 9,
+        "faculty": "Thomas Gould",
+        "session": "B5: Neuromuscular Junction",
+        "question": "A miniature endplate potential (MEPP) represents the smallest measurable electrical response at the neuromuscular junction in the absence of a motor neuron action potential. A single MEPP is physically generated by the release of:",
+        "options": [
+            "One molecule of acetylcholine",
+            "One quantum (approximately 10,000 molecules) of acetylcholine from a single vesicle",
+            "The contents of roughly 100 to 200 synaptic vesicles simultaneously",
+            "The spontaneous opening of a single postsynaptic nicotinic receptor",
+            "The leakage of calcium ions from the presynaptic terminal"
+        ],
+        "correct_answer": "One quantum (approximately 10,000 molecules) of acetylcholine from a single vesicle",
+        "explanation": "A miniature endplate potential (MEPP) is the small (~0.5 mV) depolarization of the postsynaptic membrane caused by the spontaneous release of a single presynaptic vesicle containing one 'quantum' of acetylcholine (roughly 10,000 ACh molecules)."
+    },
+    {
+        "id": 10,
+        "faculty": "Marin Pilloud",
+        "session": "B5: Anatomy- Cranial Cavity",
+        "question": "Within the dural venous sinus system, the straight sinus courses along the junction of the falx cerebri and the tentorium cerebelli. It is anatomically formed by the direct confluence of which of the following two vascular structures?",
+        "options": [
+            "Superior sagittal sinus and transverse sinus",
+            "Inferior sagittal sinus and great cerebral vein of Galen",
+            "Superior petrosal sinus and cavernous sinus",
+            "Occipital sinus and sigmoid sinus",
+            "Internal jugular vein and inferior petrosal sinus"
+        ],
+        "correct_answer": "Inferior sagittal sinus and great cerebral vein of Galen",
+        "explanation": "The straight sinus (sinus rectus) is formed exactly at the junction where the inferior sagittal sinus (running along the inferior free edge of the falx cerebri) merges with the great cerebral vein of Galen (draining the deep cerebral structures). It then drains posteriorly into the confluence of sinuses."
+    },
+    {
+        "id": 11,
+        "faculty": "Marin Pilloud",
+        "session": "B5: Anatomy- Cranial Cavity",
+        "question": "The falx cerebri is a sickle-shaped reflection of dura mater situated in the longitudinal cerebral fissure. To which specific bony projection of the ethmoid bone does the anterior portion of the falx cerebri securely attach?",
+        "options": [
+            "Anterior clinoid process",
+            "Crista galli",
+            "Cribriform plate",
+            "Sella turcica",
+            "Internal occipital protuberance"
+        ],
+        "correct_answer": "Crista galli",
+        "explanation": "The crista galli is a prominent, thick, smooth triangular median ridge of bone projecting superiorly from the ethmoid bone. It serves as the primary anterior point of attachment for the falx cerebri."
+    },
+    {
+        "id": 12,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Vision 1",
+        "question": "In the complex microanatomy of the retina, lateral inhibition is critical for enhancing edge detection and spatial contrast. Which of the following specific retinal cell types is primarily responsible for mediating this lateral inhibition in the outer plexiform layer?",
+        "options": [
+            "Amacrine cells",
+            "Müller glia",
+            "Horizontal cells",
+            "Bipolar cells",
+            "Ganglion cells"
+        ],
+        "correct_answer": "Horizontal cells",
+        "explanation": "Horizontal cells are laterally interconnecting neurons located in the inner nuclear layer that project their processes into the outer plexiform layer. They receive input from multiple photoreceptors and provide inhibitory feedback, mediating lateral inhibition to enhance visual contrast and edge detection."
+    },
+    {
+        "id": 13,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Vision 1",
+        "question": "In total darkness, the rod photoreceptors of the retina are continuously depolarized due to an inward 'dark current' of sodium and calcium. Approximately what is the resting membrane potential of a rod cell in this dark state?",
+        "options": [
+            "-70 mV",
+            "-90 mV",
+            "-40 mV",
+            "0 mV",
+            "+20 mV"
+        ],
+        "correct_answer": "-40 mV",
+        "explanation": "Due to the open cGMP-gated cation channels in the dark, the constant influx of Na+ and Ca2+ (the dark current) keeps the rod photoreceptor relatively depolarized at a resting membrane potential of approximately -40 mV. Light closes these channels, causing the cell to hyperpolarize towards -70 mV."
+    },
+    {
+        "id": 14,
+        "faculty": "Gillian Moritz",
+        "session": "Orbit B5: Anatomy-",
+        "question": "The superior oblique muscle changes its direction of pull by passing its tendon through a fibrocartilaginous loop known as the trochlea. To which specific bone of the orbit is the trochlea anatomically attached?",
+        "options": [
+            "Maxillary bone",
+            "Sphenoid bone",
+            "Ethmoid bone",
+            "Zygomatic bone",
+            "Frontal bone"
+        ],
+        "correct_answer": "Frontal bone",
+        "explanation": "The trochlea is a pulley-like fibrocartilaginous structure that redirects the tendon of the superior oblique muscle. It is securely attached to the trochlear fovea (or spine) located on the superomedial aspect of the frontal bone, just inside the orbital rim."
+    },
+    {
+        "id": 15,
+        "faculty": "Gillian Moritz",
+        "session": "Orbit B5: Anatomy-",
+        "question": "All of the rectus muscles of the eye, as well as the superior oblique, originate from the posterior apex of the orbit near the Annulus of Zinn. Which extraocular muscle is uniquely distinguished by its origin from the anterior, medial aspect of the orbital floor?",
+        "options": [
+            "Superior oblique",
+            "Medial rectus",
+            "Inferior oblique",
+            "Inferior rectus",
+            "Levator palpebrae superioris"
+        ],
+        "correct_answer": "Inferior oblique",
+        "explanation": "The inferior oblique is the only extraocular muscle that does not originate from the posterior orbit (Annulus of Zinn or surrounding bone). Instead, it originates anteriorly from the orbital surface of the maxillary bone, near the lacrimal fossa."
+    },
+    {
+        "id": 16,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Vision 2",
+        "question": "In the lateral geniculate nucleus (LGN) of the thalamus, inputs from the retina are strictly segregated by functional pathway and eye of origin. Which specific layers of the LGN receive input from the large M-type retinal ganglion cells that are primarily responsible for analyzing motion and spatial relationships (the magnocellular pathway)?",
+        "options": [
+            "Layers 3 and 4",
+            "Layers 1 and 2",
+            "Layers 4 and 6",
+            "Layers 3, 4, 5, and 6",
+            "The interlaminar (koniocellular) regions"
+        ],
+        "correct_answer": "Layers 1 and 2",
+        "explanation": "The LGN has six distinct layers. The ventral two layers (Layers 1 and 2) consist of large neurons and are called the magnocellular layers; they receive input from M-type ganglion cells and process motion and gross spatial features. The dorsal four layers (Layers 3, 4, 5, and 6) are the parvocellular layers."
+    },
+    {
+        "id": 17,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Vision 2",
+        "question": "The optic radiations project from the lateral geniculate nucleus to the primary visual cortex. A subset of these fibers, known as Meyer's loop, specifically carries visual information corresponding to the superior visual field. Through which specific cerebral lobe does Meyer's loop course before reaching the occipital cortex?",
+        "options": [
+            "Frontal lobe",
+            "Parietal lobe",
+            "Temporal lobe",
+            "Insular lobe",
+            "Limbic lobe"
+        ],
+        "correct_answer": "Temporal lobe",
+        "explanation": "Meyer's loop consists of the inferior optic radiation fibers, which carry information from the inferior retina (corresponding to the superior visual field). These fibers uniquely sweep forward and laterally into the temporal lobe before curving back to the inferior bank of the calcarine sulcus. A temporal lobe lesion classically causes a 'pie in the sky' superior quadrantanopia."
+    },
+    {
+        "id": 18,
+        "faculty": "Mitchell Strominger",
+        "session": "B5: (REQUIRED) Eye Movement and Strabismus",
+        "question": "During strabismus surgery, the ophthalmologist utilizes the 'Spiral of Tillaux' as a critical anatomical landmark. This term specifically refers to the sequential arrangement of which of the following?",
+        "options": [
+            "The branching pattern of the ophthalmic artery around the optic nerve",
+            "The arrangement of the vortex veins exiting the posterior sclera",
+            "The increasing distances of the rectus muscle insertions from the corneal limbus",
+            "The pathway of the sympathetic fibers encircling the internal carotid artery",
+            "The winding course of the trochlear nerve prior to entering the orbit"
+        ],
+        "correct_answer": "The increasing distances of the rectus muscle insertions from the corneal limbus",
+        "explanation": "The Spiral of Tillaux is an imaginary line connecting the insertions of the four rectus muscles on the sclera. It illustrates that the insertions are not equidistant from the corneal limbus; rather, the distance progressively increases starting from the medial rectus (closest), to the inferior rectus, lateral rectus, and finally the superior rectus (farthest)."
+    },
+    {
+        "id": 19,
+        "faculty": "Mitchell Strominger",
+        "session": "B5: (REQUIRED) Eye Movement and Strabismus",
+        "question": "The extraocular muscles have complex primary, secondary, and tertiary actions depending on the position of the globe. When the eye is fully abducted, which of the following muscles acts almost exclusively to cause intorsion?",
+        "options": [
+            "Superior rectus",
+            "Inferior rectus",
+            "Superior oblique",
+            "Inferior oblique",
+            "Medial rectus"
+        ],
+        "correct_answer": "Superior oblique",
+        "explanation": "The superior oblique muscle depresses, intorts, and abducts the eye. However, its primary action changes based on eye position. When the eye is adducted, it acts primarily as a depressor. When the eye is fully abducted, its mechanical axis aligns such that it acts almost exclusively as an intorter."
+    },
+    {
+        "id": 20,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy - Ear",
+        "question": "To protect the delicate structures of the inner ear from damage due to loud noises, the acoustic reflex causes the contraction of specific middle ear muscles. Which of the following correctly pairs the muscle involved in this reflex with its cranial nerve innervation?",
+        "options": [
+            "Tensor tympani - Facial nerve (CN VII)",
+            "Stapedius - Trigeminal nerve (CN V3)",
+            "Stapedius - Facial nerve (CN VII)",
+            "Tensor tympani - Glossopharyngeal nerve (CN IX)",
+            "Salpingopharyngeus - Vagus nerve (CN X)"
+        ],
+        "correct_answer": "Stapedius - Facial nerve (CN VII)",
+        "explanation": "The acoustic attenuation reflex utilizes two muscles: the stapedius and the tensor tympani. The stapedius muscle, which attaches to the neck of the stapes, is innervated by a branch of the facial nerve (CN VII). The tensor tympani, which attaches to the malleus, is innervated by the mandibular division of the trigeminal nerve (CN V3)."
+    },
+    {
+        "id": 21,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy - Ear",
+        "question": "The mechanical vibrations of the tympanic membrane are amplified and transmitted across the middle ear by the ossicular chain. Which specific anatomical articulation exists between the stapes and the bony labyrinth of the inner ear?",
+        "options": [
+            "The head of the stapes articulates with the incus",
+            "The base (footplate) of the stapes attaches to the round window",
+            "The base (footplate) of the stapes attaches to the oval window",
+            "The crura of the stapes attach directly to the basilar membrane",
+            "The base of the stapes articulates with the promontory"
+        ],
+        "correct_answer": "The base (footplate) of the stapes attaches to the oval window",
+        "explanation": "The ossicular chain consists of the malleus, incus, and stapes. The base (or footplate) of the stapes is securely fitted into the oval window of the bony labyrinth, held in place by the annular ligament. Movement of the stapes pushes the oval window inward, displacing the perilymph in the scala vestibuli."
+    },
+    {
+        "id": 22,
+        "faculty": "Gillian Moritz",
+        "session": "B5: Anatomy- Vestibular",
+        "question": "The cell bodies of the primary afferent neurons that carry sensory information from the semicircular canals and otolith organs are housed within a specific peripheral ganglion. What is the proper anatomical name for this structure?",
+        "options": [
+            "Spiral ganglion",
+            "Geniculate ganglion",
+            "Scarpa's ganglion",
+            "Pterygopalatine ganglion",
+            "Nodose ganglion"
+        ],
+        "correct_answer": "Scarpa's ganglion",
+        "explanation": "The primary sensory neurons for the vestibular system are bipolar neurons whose cell bodies are located in the vestibular ganglion, classically known as Scarpa's ganglion. This ganglion is located within the internal acoustic meatus. The spiral ganglion houses the cell bodies for the auditory pathway."
+    },
+    {
+        "id": 23,
+        "faculty": "Luis Aguilar",
+        "session": "B5: Physiology Of The Ear",
+        "question": "The endolymph within the scala media of the cochlea possesses a uniquely high concentration of potassium, generating an endocochlear potential of roughly +80 mV. Which of the following specialized structures is responsible for continuously secreting this potassium-rich fluid?",
+        "options": [
+            "Reissner's membrane",
+            "Tectorial membrane",
+            "Stria vascularis",
+            "Organ of Corti",
+            "Helicotrema"
+        ],
+        "correct_answer": "Stria vascularis",
+        "explanation": "The stria vascularis is a highly vascularized layer of specialized epithelium located on the lateral wall of the cochlear duct (scala media). It contains active ion pumps that continuously secrete potassium into the endolymph, maintaining the high positive endocochlear potential necessary for auditory hair cell transduction."
+    },
+    {
+        "id": 24,
+        "faculty": "Luis Aguilar",
+        "session": "B5: Physiology Of The Ear",
+        "question": "Outer hair cells uniquely function as mechanical amplifiers within the cochlea, physically changing their length in response to changes in membrane potential (electromotility). This rapid length change is driven by which highly specific, voltage-sensitive motor protein densely packed in their lateral membranes?",
+        "options": [
+            "Myosin V",
+            "Kinesin-1",
+            "Dynein",
+            "Prestin",
+            "Cadherin"
+        ],
+        "correct_answer": "Prestin",
+        "explanation": "Prestin is the unique, voltage-sensitive motor protein found almost exclusively in the lateral membranes of outer hair cells in the cochlea. When the outer hair cell depolarizes, prestin undergoes a conformational change that causes the entire cell to contract, physically amplifying the motion of the basilar membrane and tuning auditory sensitivity."
+    },
+    {
+        "id": 25,
+        "faculty": "Christopher Way",
+        "session": "B5: (Pre-Recorded Video) Stroke",
+        "question": "A 55-year-old patient presents with an ipsilateral oculomotor nerve (CN III) palsy (down and out eye, dilated pupil) and contralateral hemiparesis. This specific brainstem stroke syndrome, localizing to the paramedian midbrain and cerebral peduncle, is formally known as:",
+        "options": [
+            "Wallenberg syndrome",
+            "Claude's syndrome",
+            "Benedikt's syndrome",
+            "Weber's syndrome",
+            "Millard-Gubler syndrome"
+        ],
+        "correct_answer": "Weber's syndrome",
+        "explanation": "Weber's syndrome (superior alternating hemiplegia) is caused by an infarction in the medial midbrain, typically due to occlusion of paramedian branches of the posterior cerebral artery (PCA). It damages the exiting fascicles of the oculomotor nerve (CN III), causing ipsilateral palsy, and damages the descending corticospinal tracts in the cerebral peduncle, causing contralateral hemiparesis."
+    },
+    {
+        "id": 26,
+        "faculty": "Christopher Way",
+        "session": "B5: (Pre-Recorded Video) Stroke",
+        "question": "A patient suffering from an ischemic stroke in the paramedian branches of the basilar artery will most likely present with signs localizing to which specific region of the brainstem?",
+        "options": [
+            "Dorsal midbrain",
+            "Ventral pons",
+            "Lateral medulla",
+            "Tegmentum of the pons",
+            "Medial medulla"
+        ],
+        "correct_answer": "Ventral pons",
+        "explanation": "The paramedian branches of the basilar artery plunge directly into the ventral (basal) pons, supplying the massive descending corticospinal tracts and the pontine nuclei. A bilateral occlusion of these branches causes infarction of the ventral pons, leading to classic Locked-in syndrome (quadriplegia and anarthria with preserved consciousness)."
+    },
+    {
+        "id": 27,
+        "faculty": "Christopher Way",
+        "session": "B5: (Pre-Recorded Video) Stroke",
+        "question": "Dejerine-Roussy syndrome is a rare condition that arises months after a stroke, characterized by severe, spontaneous, burning pain on the side of the body contralateral to the lesion. This classic 'central pain syndrome' is caused by an ischemic infarction localizing specifically to which of the following structures?",
+        "options": [
+            "Primary somatosensory cortex",
+            "Ventral posterolateral (VPL) nucleus of the thalamus",
+            "Lateral spinothalamic tract in the cervical cord",
+            "Caudate nucleus",
+            "Posterior limb of the internal capsule"
+        ],
+        "correct_answer": "Ventral posterolateral (VPL) nucleus of the thalamus",
+        "explanation": "Dejerine-Roussy syndrome (Thalamic Pain Syndrome) is a neuropathic pain syndrome that occurs following a stroke in the thalamus, most specifically the Ventral Posterolateral (VPL) or Ventral Posteromedial (VPM) nuclei, which process ascending sensory information. As the initial sensory loss recovers, it is replaced by excruciating, spontaneous central pain."
+    },
+    {
+        "id": 28,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Superficial And Deep Neck",
+        "question": "During a radical neck dissection, a thin loop of nerve fibers is identified embedded in the anterior wall of the carotid sheath. This structure, the ansa cervicalis, provides motor innervation to the infrahyoid ('strap') muscles. The superior root of this loop is formed primarily by fibers from which specific spinal nerve, which transiently hitchhikes on the hypoglossal nerve?",
+        "options": [
+            "C1",
+            "C2",
+            "C3",
+            "C4",
+            "C5"
+        ],
+        "correct_answer": "C1",
+        "explanation": "The ansa cervicalis is a nerve loop in the neck. Its superior root (descendens hypoglossi) is formed by fibers from the C1 spinal nerve, which briefly join and hitchhike along the hypoglossal nerve (CN XII) before descending in front of the carotid sheath. The inferior root is formed by fibers from C2 and C3."
+    },
+    {
+        "id": 29,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Superficial And Deep Neck",
+        "question": "The fascial planes of the deep neck strictly compartmentalize structures and direct the spread of infection. The retropharyngeal space is a critical potential space bounded anteriorly by the buccopharyngeal fascia. What specific fascial layer forms the posterior boundary of the true retropharyngeal space?",
+        "options": [
+            "Pretracheal fascia",
+            "Alar fascia",
+            "Prevertebral fascia",
+            "Investing fascia",
+            "Carotid sheath"
+        ],
+        "correct_answer": "Alar fascia",
+        "explanation": "The true retropharyngeal space is located between the buccopharyngeal fascia (anteriorly) and the alar fascia (posteriorly). The space posterior to the alar fascia, between it and the prevertebral fascia, is known as the 'danger space' because it extends continuously all the way down into the posterior mediastinum."
+    },
+    {
+        "id": 30,
+        "faculty": "Robert Renden",
+        "session": "B5: Somatosensory And Pain",
+        "question": "First-order nociceptive afferent fibers enter the spinal cord via the dorsal root and synapse in specific, highly organized layers of the dorsal horn. Which of the following Rexed laminae, known anatomically as the substantia gelatinosa, is a primary termination site for these unmyelinated C-fibers?",
+        "options": [
+            "Lamina I",
+            "Lamina II",
+            "Lamina IV",
+            "Lamina VII",
+            "Lamina IX"
+        ],
+        "correct_answer": "Lamina II",
+        "explanation": "The gray matter of the spinal cord is divided into Rexed laminae. Lamina II is anatomically designated as the substantia gelatinosa. It is rich in interneurons and is the major termination and processing site for unmyelinated C-fibers and thinly myelinated A-delta fibers carrying pain and temperature information."
+    },
+    {
+        "id": 31,
+        "faculty": "Robert Renden",
+        "session": "B5: Somatosensory And Pain",
+        "question": "Peripheral nociceptors utilize various specialized ion channels to detect noxious environmental stimuli. Which specific transient receptor potential (TRP) channel acts as a molecular transducer for noxious heat (>43°C) and is also directly activated by capsaicin, the pungent compound in chili peppers?",
+        "options": [
+            "TRPM8",
+            "TRPA1",
+            "TRPV1",
+            "ASIC1",
+            "Nav1.7"
+        ],
+        "correct_answer": "TRPV1",
+        "explanation": "The Transient Receptor Potential Vanilloid 1 (TRPV1) channel is a non-selective cation channel expressed on nociceptive nerve endings. It serves as a polymodal sensor, famously activated by noxious heat (>43°C), acidic pH, and capsaicin. TRPM8, by contrast, is activated by cold and menthol."
+    },
+    {
+        "id": 32,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Chemical Senses",
+        "question": "The surface of the human tongue is covered with various types of papillae that serve different functions. Which of the following papillae are the most numerous across the anterior dorsal surface, serve a primarily mechanical/tactile role, and specifically completely lack taste buds?",
+        "options": [
+            "Fungiform papillae",
+            "Foliate papillae",
+            "Circumvallate papillae",
+            "Filiform papillae",
+            "Lenticular papillae"
+        ],
+        "correct_answer": "Filiform papillae",
+        "explanation": "Filiform papillae are small, cone-shaped, and the most numerous papillae on the tongue. They are heavily keratinized and function purely mechanically to provide friction for manipulating food. Uniquely among the major papillae types, filiform papillae do not contain any taste buds."
+    },
+    {
+        "id": 33,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Chemical Senses",
+        "question": "During olfactory signal transduction, the binding of an odorant to its receptor activates the specific G-protein, Golf. The alpha subunit of Golf then directly activates which specific enzyme to generate the second messenger cAMP?",
+        "options": [
+            "Phospholipase C",
+            "Guanylate cyclase",
+            "Protein kinase A",
+            "Adenylate cyclase III",
+            "Phosphodiesterase"
+        ],
+        "correct_answer": "Adenylate cyclase III",
+        "explanation": "In olfactory receptor neurons, activation of Golf stimulates Adenylate Cyclase III (ACIII), an olfactory-specific isoform. ACIII converts ATP into cAMP, which then binds to and opens cyclic nucleotide-gated (CNG) cation channels, depolarizing the cell. (Phosphodiesterase is used in vision, Phospholipase C in some taste modalities)."
+    },
+    {
+        "id": 34,
+        "faculty": "Gillian Moritz; Patrick Russell",
+        "session": "B5: Ultrasound Eye-",
+        "question": "Point-of-care ocular ultrasound can be utilized to indirectly assess for elevated intracranial pressure in a trauma patient. To optimize diagnostic accuracy when measuring the optic nerve sheath diameter (ONSD), at what precise anatomical distance posterior to the globe should the measurement be taken?",
+        "options": [
+            "1 mm",
+            "5 mm",
+            "10 mm",
+            "3 mm",
+            "At the optic chiasm"
+        ],
+        "correct_answer": "3 mm",
+        "explanation": "When measuring the optic nerve sheath diameter (ONSD) on ultrasound to evaluate for elevated intracranial pressure, the measurement should be taken exactly 3 mm behind the posterior pole of the globe. At this location, the distensibility of the optic nerve sheath is maximal, making it the most sensitive area for detecting pressure changes."
+    },
+    {
+        "id": 35,
+        "faculty": "Gillian Moritz; Patrick Russell",
+        "session": "B5: Ultrasound Eye-",
+        "question": "When utilizing point-of-care ultrasound to evaluate a patient with sudden vision loss and flashes of light, a hyperechoic, undulating membrane tethered specifically to the optic disc is visualized in the posterior segment. This finding is highly specific for:",
+        "options": [
+            "Cataracts",
+            "Vitreous hemorrhage",
+            "Lens subluxation",
+            "Papilledema",
+            "Retinal detachment"
+        ],
+        "correct_answer": "Retinal detachment",
+        "explanation": "On ocular ultrasound, a retinal detachment classically appears as a bright, hyperechoic, V-shaped or undulating membrane that remains tightly tethered posteriorly at the optic disc, differentiating it from a posterior vitreous detachment (which may cross the disc)."
+    },
+    {
+        "id": 36,
+        "faculty": "Courtney Garrett; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Miguel Cara",
+        "question": "In the process of Wallerian degeneration following a severe peripheral nerve injury, the distal axon breaks down and myelin is cleared. To facilitate subsequent regeneration, which specific cells proliferate and align in longitudinal columns known as 'bands of Büngner' to physically guide the regenerating axon sprout?",
+        "options": [
+            "Astrocytes",
+            "Microglia",
+            "Schwann cells",
+            "Oligodendrocytes",
+            "Fibroblasts"
+        ],
+        "correct_answer": "Schwann cells",
+        "explanation": "Following peripheral nerve transection, Schwann cells in the distal stump discard their myelin sheaths, proliferate, and line up end-to-end to form tubular structures called bands of Büngner. These bands secrete neurotrophic factors and provide a physical conduit to guide the regenerating axon back to its target."
+    },
+    {
+        "id": 37,
+        "faculty": "Courtney Garrett; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Miguel Cara",
+        "question": "Following axonal transection, the neuronal cell body undergoes a reparative reaction termed chromatolysis, characterized histologically by the dispersion of Nissl substance. This dispersion signifies a massive cellular shift towards the synthesis of which specific components necessary for axonal repair?",
+        "options": [
+            "Neurotransmitter vesicles",
+            "Structural cytoskeletal proteins (e.g., tubulin, actin)",
+            "Myelin basic protein",
+            "Voltage-gated sodium channels",
+            "Mitochondrial respiratory enzymes"
+        ],
+        "correct_answer": "Structural cytoskeletal proteins (e.g., tubulin, actin)",
+        "explanation": "Chromatolysis reflects the neuron abandoning its normal role of neurotransmission to focus entirely on survival and repair. The breakdown of Nissl bodies (rough ER) represents a shift in gene expression toward the massive synthesis of structural cytoskeletal proteins (tubulin, actin, neurofilaments) required to physically rebuild the severed axon."
+    },
+    {
+        "id": 38,
+        "faculty": "Thomas Gould",
+        "session": "B5: Spinal Cord And Descending Pathways",
+        "question": "While the corticospinal tract is the dominant pathway for voluntary movement in humans, several extrapyramidal tracts modulate posture and tone. Which of the following descending tracts originates in the midbrain and primarily facilitates the activity of flexor motor neurons in the upper extremities?",
+        "options": [
+            "Vestibulospinal tract",
+            "Tectospinal tract",
+            "Rubrospinal tract",
+            "Reticulospinal tract",
+            "Anterior corticospinal tract"
+        ],
+        "correct_answer": "Rubrospinal tract",
+        "explanation": "The rubrospinal tract originates in the red nucleus of the midbrain. It rapidly decussates in the ventral tegmental decussation and descends in the lateral funiculus of the spinal cord. In humans, it primarily facilitates lower motor neurons that innervate flexor muscles of the upper limbs, playing a key role in the flexed arm posture seen in decorticate posturing."
+    },
+    {
+        "id": 39,
+        "faculty": "Thomas Gould",
+        "session": "B5: Spinal Cord And Descending Pathways",
+        "question": "A sudden, bright flash of light in the peripheral visual field reflexively causes a person to rapidly turn their head and eyes toward the stimulus. Which specific descending motor pathway, originating in the superior colliculus, mediates this reflexive head-turning movement?",
+        "options": [
+            "Vestibulospinal tract",
+            "Tectospinal tract",
+            "Rubrospinal tract",
+            "Reticulospinal tract",
+            "Corticobulbar tract"
+        ],
+        "correct_answer": "Tectospinal tract",
+        "explanation": "The tectospinal tract originates in the superior colliculus (the 'tectum' of the midbrain), which processes visual input. The tract decussates immediately and descends to the cervical spinal cord, where it innervates motor neurons controlling the neck muscles, mediating reflexive head orientation to visual stimuli."
+    },
+    {
+        "id": 40,
+        "faculty": "Carl Sievert",
+        "session": "B5: Basal Ganglia",
+        "question": "Histological and neurochemical analysis of the striatum reveals a highly heterogeneous organization, divided into the 'patch' (or striosome) compartments and the surrounding 'matrix'. The striosome compartments are specifically enriched in which of the following receptors compared to the matrix?",
+        "options": [
+            "Nicotinic acetylcholine receptors",
+            "Dopamine D2 receptors",
+            "Mu-opioid receptors",
+            "Glutamate NMDA receptors",
+            "Serotonin 5-HT2A receptors"
+        ],
+        "correct_answer": "Mu-opioid receptors",
+        "explanation": "The striatum is divided neurochemically into striosomes (patches) embedded within a larger matrix. The striosomes are classically identified by their remarkably high density of mu-opioid receptors, whereas the matrix is rich in acetylcholinesterase and calbindin. Striosomes are thought to be intimately involved in limbic and reward-based processing."
+    },
+    {
+        "id": 41,
+        "faculty": "Carl Sievert",
+        "session": "B5: Basal Ganglia",
+        "question": "In addition to the classic direct and indirect pathways of the basal ganglia, modern models include a third pathway that allows the cerebral cortex to rapidly and powerfully inhibit movement. This pathway projects directly from the cortex to the subthalamic nucleus, completely bypassing the striatum. What is the specific name of this pathway?",
+        "options": [
+            "Nigrostriatal pathway",
+            "Hyperdirect pathway",
+            "Pallidothalamic pathway",
+            "Cortico-pontine pathway",
+            "Striatonigral pathway"
+        ],
+        "correct_answer": "Hyperdirect pathway",
+        "explanation": "The hyperdirect pathway consists of glutamatergic projections directly from the cerebral cortex to the subthalamic nucleus (STN), bypassing the striatum entirely. The STN then rapidly excites the internal globus pallidus, resulting in a fast, powerful inhibition of the thalamus to abruptly stop or prevent unwanted movement."
+    },
+    {
+        "id": 42,
+        "faculty": "Carl Sievert",
+        "session": "B5: Supraspinal Control Of ANS",
+        "question": "The hypothalamus contains numerous discrete nuclei with highly specific autonomic and endocrine functions. Which specific hypothalamic nucleus acts as the primary mammalian pacemaker for circadian rhythms, directly receiving entraining light input via the retinohypothalamic tract?",
+        "options": [
+            "Ventromedial nucleus",
+            "Arcuate nucleus",
+            "Paraventricular nucleus",
+            "Suprachiasmatic nucleus",
+            "Posterior nucleus"
+        ],
+        "correct_answer": "Suprachiasmatic nucleus",
+        "explanation": "The suprachiasmatic nucleus (SCN), located just above the optic chiasm, functions as the master biological clock. It intrinsically generates circadian rhythms and is synchronized to the 24-hour light-dark cycle by direct neural input from intrinsically photosensitive retinal ganglion cells via the retinohypothalamic tract."
+    },
+    {
+        "id": 43,
+        "faculty": "Carl Sievert",
+        "session": "B5: Supraspinal Control Of ANS",
+        "question": "The pupillary light reflex depends on precise parasympathetic autonomic control. Preganglionic parasympathetic fibers destined for the ciliary ganglion to mediate pupillary constriction originate in which specific midbrain nucleus?",
+        "options": [
+            "Superior salivatory nucleus",
+            "Inferior salivatory nucleus",
+            "Edinger-Westphal nucleus",
+            "Dorsal motor nucleus of the vagus",
+            "Nucleus ambiguus"
+        ],
+        "correct_answer": "Edinger-Westphal nucleus",
+        "explanation": "The Edinger-Westphal nucleus is the accessory parasympathetic nucleus of the oculomotor nerve (CN III), located in the midbrain. It houses the preganglionic parasympathetic cell bodies that travel with CN III to synapse in the ciliary ganglion, which then sends postganglionic fibers to the pupillary sphincter muscle."
+    },
+    {
+        "id": 44,
+        "faculty": "Thomas Gould",
+        "session": "B5: (REQUIRED) Interactive Session On Upper And Lower Motor Neuron Syndromes",
+        "question": "During a neurological examination, the physician strokes the inner aspect of the patient's superior thigh, eliciting a reflexive elevation of the ipsilateral testicle. This superficial reflex, the cremasteric reflex, is mediated by sensory and motor fibers from which specific spinal nerve roots?",
+        "options": [
+            "T10 and T11",
+            "T12 and L1",
+            "L1 and L2",
+            "L3 and L4",
+            "S2 and S3"
+        ],
+        "correct_answer": "L1 and L2",
+        "explanation": "The cremasteric reflex is a superficial reflex (unlike deep tendon stretch reflexes). Stroking the inner thigh stimulates sensory fibers of the ilioinguinal nerve. The afferent signal enters the spinal cord at L1-L2, and the efferent motor signal travels out via the genital branch of the genitofemoral nerve (L1-L2) to contract the cremaster muscle."
+    },
+    {
+        "id": 45,
+        "faculty": "Thomas Gould",
+        "session": "B5: (REQUIRED) Interactive Session On Upper And Lower Motor Neuron Syndromes",
+        "question": "Clonus is a characteristic Upper Motor Neuron (UMN) sign caused by the loss of descending cortical inhibition. Pathophysiologically, it is specifically defined as a series of involuntary, rhythmic muscle contractions driven by the hyperactive, self-sustaining oscillation of which specific spinal reflex arc?",
+        "options": [
+            "Golgi tendon organ reflex",
+            "Flexor withdrawal reflex",
+            "Crossed extensor reflex",
+            "Stretch reflex (myotatic reflex)",
+            "Superficial cutaneous reflex"
+        ],
+        "correct_answer": "Stretch reflex (myotatic reflex)",
+        "explanation": "Clonus (e.g., at the ankle) is a manifestation of severe spasticity. When descending UMN inhibition is lost, the basic spinal stretch (myotatic) reflex arc becomes hyper-excitable. A sudden stretch of the muscle triggers a massive reflex contraction, which stretches the antagonist muscle, which then contracts, setting up a continuous, rhythmic oscillation of the stretch reflex."
+    },
+    {
+        "id": 46,
+        "faculty": "Carl Sievert",
+        "session": "B5: Cerebellum",
+        "question": "The cerebellar cortex receives two main types of excitatory afferent input: mossy fibers and climbing fibers. While mossy fibers originate from multiple diverse sources, climbing fibers provide powerful, direct input to Purkinje cells and originate strictly from which specific brainstem structure?",
+        "options": [
+            "Red nucleus",
+            "Vestibular nuclei",
+            "Pontine nuclei",
+            "Inferior olivary nucleus",
+            "Clarke's nucleus"
+        ],
+        "correct_answer": "Inferior olivary nucleus",
+        "explanation": "The cerebellar climbing fibers have a highly specific, single source: the contralateral inferior olivary nucleus in the medulla. A single climbing fiber wraps around the dendritic tree of a single Purkinje cell, creating one of the most powerful excitatory synapses in the nervous system, critical for motor learning."
+    },
+    {
+        "id": 47,
+        "faculty": "Carl Sievert",
+        "session": "B5: Cerebellum",
+        "question": "The deep cerebellar nuclei process the inhibitory output of the cerebellar cortex and relay it to the rest of the nervous system. From lateral to medial, the deep nuclei are the dentate, emboliform, globose, and which specific medial-most nucleus?",
+        "options": [
+            "Fastigial nucleus",
+            "Red nucleus",
+            "Nucleus ambiguus",
+            "Subthalamic nucleus",
+            "Interposed nucleus"
+        ],
+        "correct_answer": "Fastigial nucleus",
+        "explanation": "The four deep cerebellar nuclei, from lateral to medial, are easily remembered by the mnemonic 'Don't Eat Greasy Foods': Dentate, Emboliform, Globose, and Fastigial. The medial-most fastigial nucleus receives input from the cerebellar vermis and projects to the vestibular nuclei and reticular formation to control posture and balance."
+    },
+    {
+        "id": 48,
+        "faculty": "Melissa Bloch Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Gene George",
+        "question": "The genetic mutation responsible for Huntington's disease is an expanded CAG trinucleotide repeat in the HTT gene. This specific, massive gene is located on the short arm (p) of which specific human chromosome?",
+        "options": [
+            "Chromosome 4",
+            "Chromosome 9",
+            "Chromosome 15",
+            "Chromosome 19",
+            "Chromosome 21"
+        ],
+        "correct_answer": "Chromosome 4",
+        "explanation": "Huntington's disease is an autosomal dominant neurodegenerative disorder caused by a trinucleotide (CAG) repeat expansion in the huntingtin (HTT) gene, which is specifically localized to the short arm of chromosome 4 (4p16.3)."
+    },
+    {
+        "id": 49,
+        "faculty": "Melissa Bloch Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Gene George",
+        "question": "While the exact pathogenic mechanism of the mutant huntingtin protein (mHTT) involves toxic gain-of-function aggregation, the normal, wild-type huntingtin protein plays a critical physiological role in the neuron. It is primarily involved in facilitating which specific intracellular process?",
+        "options": [
+            "Action potential generation via sodium channel gating",
+            "Transcription of ribosomal RNA in the nucleolus",
+            "Axonal transport of vesicles and organelles",
+            "Synthesis of myelin basic protein",
+            "Clearance of reactive oxygen species in mitochondria"
+        ],
+        "correct_answer": "Axonal transport of vesicles and organelles",
+        "explanation": "The normal, wild-type huntingtin protein (HTT) is a large scaffolding protein that interacts with molecular motors (like dynein and kinesin) and microtubules. It is critical for the fast axonal transport of vital cargo, including brain-derived neurotrophic factor (BDNF) vesicles, from the cortex to the striatum. Disruption of this transport by mutant HTT contributes heavily to striatal cell death."
+    },
+    {
+        "id": 50,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Pharynx, Oral Cavity",
+        "question": "The palatine tonsils are situated laterally in the oropharynx within the tonsillar fossa. This fossa is bounded anteriorly by the palatoglossal arch and posteriorly by the palatopharyngeal arch. Which specific underlying muscle forms the posterior pillar (arch)?",
+        "options": [
+            "Palatoglossus",
+            "Palatopharyngeus",
+            "Superior pharyngeal constrictor",
+            "Stylopharyngeus",
+            "Salpingopharyngeus"
+        ],
+        "correct_answer": "Palatopharyngeus",
+        "explanation": "The tonsillar fossa houses the palatine tonsil. Its anterior pillar is formed by the palatoglossus muscle covered by mucosa, and its posterior pillar is formed by the palatopharyngeus muscle covered by mucosa."
+    },
+    {
+        "id": 51,
+        "faculty": "Carl Sievert",
+        "session": "B5: Anatomy- Pharynx, Oral Cavity",
+        "question": "The sensory innervation of the tongue is divided embryologically. While the facial nerve (chorda tympani) provides taste to the anterior two-thirds, which specific cranial nerve provides general somatic sensation (touch, pain, temperature) to the posterior one-third of the tongue?",
+        "options": [
+            "Trigeminal nerve (CN V3)",
+            "Facial nerve (CN VII)",
+            "Glossopharyngeal nerve (CN IX)",
+            "Vagus nerve (CN X)",
+            "Hypoglossal nerve (CN XII)"
+        ],
+        "correct_answer": "Glossopharyngeal nerve (CN IX)",
+        "explanation": "The posterior one-third of the tongue receives both its general somatic sensation (touch, pain) and its special sensation (taste) from the glossopharyngeal nerve (CN IX). The anterior two-thirds receives general sensation from V3 (lingual nerve) and taste from VII (chorda tympani)."
+    },
+    {
+        "id": 52,
+        "faculty": "Timothy Louie",
+        "session": "B5: Movement Disorders",
+        "question": "Tetrabenazine is a medication specifically utilized to treat the severe, hyperkinetic chorea associated with Huntington's disease. It exerts its pharmacological effect by specifically and reversibly inhibiting which of the following proteins?",
+        "options": [
+            "Monoamine oxidase B (MAO-B)",
+            "Catechol-O-methyltransferase (COMT)",
+            "Vesicular monoamine transporter 2 (VMAT2)",
+            "Dopamine D2 receptors",
+            "Tyrosine hydroxylase"
+        ],
+        "correct_answer": "Vesicular monoamine transporter 2 (VMAT2)",
+        "explanation": "Tetrabenazine acts by potently and reversibly inhibiting VMAT2, the pump responsible for loading monoamines (like dopamine) into presynaptic vesicles. By blocking VMAT2, dopamine is depleted from the presynaptic terminal, reducing dopaminergic transmission to the striatum and thereby dampening the hyperkinetic chorea."
+    },
+    {
+        "id": 53,
+        "faculty": "Timothy Louie",
+        "session": "B5: Movement Disorders",
+        "question": "In Wilson's disease (hepatolenticular degeneration), impaired copper metabolism leads to toxic copper accumulation in various tissues. The characteristic Kayser-Fleischer rings represent copper deposition specifically within which precise anatomical layer of the cornea?",
+        "options": [
+            "Epithelium",
+            "Bowman's layer",
+            "Corneal stroma",
+            "Descemet's membrane",
+            "Endothelium"
+        ],
+        "correct_answer": "Descemet's membrane",
+        "explanation": "Kayser-Fleischer rings are the hallmark ocular sign of Wilson's disease. They appear as golden-brown or greenish rings at the limbus of the cornea and represent the toxic deposition of copper granules specifically within Descemet's membrane, usually beginning at the superior and inferior poles."
+    },
+    {
+        "id": 54,
+        "faculty": "Timothy Louie",
+        "session": "B5: (REQUIRED) Neuropathy And EMG",
+        "question": "When performing nerve conduction studies (NCS) to evaluate a peripheral neuropathy, the technician observes an isolated, marked prolongation of the distal latency and a significant slowing of the overall conduction velocity, with relative preservation of the CMAP amplitude. This specific electrophysiological pattern primarily indicates which pathophysiological process?",
+        "options": [
+            "Severe axonal loss",
+            "Segmental demyelination",
+            "Neuromuscular junction blockade",
+            "Anterior horn cell degeneration",
+            "Primary myopathy"
+        ],
+        "correct_answer": "Segmental demyelination",
+        "explanation": "In nerve conduction studies, the speed of the electrical signal (conduction velocity and distal latency) is primarily a function of the integrity of the myelin sheath. Therefore, significant slowing of the signal indicates a demyelinating neuropathy (e.g., Guillain-Barré, CIDP). Loss of signal amplitude, by contrast, indicates axonal death."
+    },
+    {
+        "id": 55,
+        "faculty": "Timothy Louie",
+        "session": "B5: (REQUIRED) Neuropathy And EMG",
+        "question": "Charcot-Marie-Tooth disease type 1A (CMT1A) is the most common inherited peripheral neuropathy, presenting with severe distal demyelination. It is specifically caused by a genomic duplication (rather than a point mutation) of the gene encoding which specific myelin structural protein?",
+        "options": [
+            "Myelin basic protein (MBP)",
+            "Proteolipid protein (PLP1)",
+            "Peripheral myelin protein 22 (PMP22)",
+            "Myelin-associated glycoprotein (MAG)",
+            "Connexin 32 (Cx32)"
+        ],
+        "correct_answer": "Peripheral myelin protein 22 (PMP22)",
+        "explanation": "CMT1A accounts for over 50% of all Charcot-Marie-Tooth cases. It is almost exclusively caused by a 1.5 Mb duplication on chromosome 17p11.2, which contains the PMP22 gene. The overexpression of the Peripheral Myelin Protein 22 alters Schwann cell function, leading to progressive peripheral demyelination."
+    },
+    {
+        "id": 56,
+        "faculty": "Danielle Stage",
+        "session": "B5: Developmental Assessment Of Children",
+        "question": "During normative fine motor and visual-motor development, children acquire the ability to copy geometric shapes in a highly predictable sequence. While a child can typically copy a drawn circle at 3 years of age, at what specific average age is a child typically expected to be able to successfully copy a square?",
+        "options": [
+            "3.5 years",
+            "4 years",
+            "4.5 years",
+            "5 years",
+            "6 years"
+        ],
+        "correct_answer": "4.5 years",
+        "explanation": "The progression of copying shapes is a classic developmental metric: a child copies a line at 2, a circle at 3, a cross (+) at 4, a square at 4.5, and a triangle at 5 years of age."
+    },
+    {
+        "id": 57,
+        "faculty": "Danielle Stage",
+        "session": "B5: Developmental Assessment Of Children",
+        "question": "A pediatrician is assessing the fine motor skills of a toddler using standard wooden blocks. According to normative developmental milestones, at what specific age should a child typically be able to build a tower of exactly 4 cubes?",
+        "options": [
+            "12 months",
+            "15 months",
+            "18 months",
+            "24 months",
+            "30 months"
+        ],
+        "correct_answer": "18 months",
+        "explanation": "Block stacking follows a predictable milestone trajectory: a 15-month-old builds a tower of 2 blocks; an 18-month-old builds a tower of 4 blocks; a 24-month-old builds a tower of 6 blocks; and a 30-month-old builds a tower of 8 blocks."
+    },
+    {
+        "id": 58,
+        "faculty": "Jennifer Ross",
+        "session": "B5: Substance Abuse Disorder",
+        "question": "Disulfiram is a pharmacologic agent used in the treatment of alcohol dependence. It acts as a deterrent by causing a severe, aversive physical reaction upon alcohol consumption. It achieves this by directly and irreversibly inhibiting which specific enzyme in the alcohol metabolism pathway?",
+        "options": [
+            "Alcohol dehydrogenase",
+            "Cytochrome P450 2E1",
+            "Aldehyde dehydrogenase",
+            "Catalase",
+            "Monoamine oxidase"
+        ],
+        "correct_answer": "Aldehyde dehydrogenase",
+        "explanation": "Alcohol is metabolized by alcohol dehydrogenase into acetaldehyde (which is toxic), and then rapidly converted by aldehyde dehydrogenase into harmless acetate. Disulfiram irreversibly inhibits aldehyde dehydrogenase, causing a massive, rapid accumulation of toxic acetaldehyde if alcohol is consumed, leading to severe flushing, tachycardia, nausea, and vomiting."
+    },
+    {
+        "id": 59,
+        "faculty": "Jennifer Ross",
+        "session": "B5: Substance Abuse Disorder",
+        "question": "The reinforcing, euphoric, and highly addictive effects of cocaine are primarily mediated by its direct action on the presynaptic terminals of the mesolimbic reward pathway. Which specific molecular mechanism completely defines cocaine's primary action at this site?",
+        "options": [
+            "Stimulation of presynaptic dopamine release from vesicles",
+            "Direct agonism of postsynaptic D1 dopamine receptors",
+            "Irreversible inhibition of monoamine oxidase B",
+            "Competitive inhibition of the presynaptic dopamine transporter (DAT)",
+            "Allosteric modulation of the GABA-A receptor"
+        ],
+        "correct_answer": "Competitive inhibition of the presynaptic dopamine transporter (DAT)",
+        "explanation": "Cocaine functions primarily as a monoamine reuptake inhibitor. In the central reward pathways (nucleus accumbens), it binds to and blocks the presynaptic dopamine transporter (DAT). This prevents the reuptake of dopamine, leading to a massive accumulation of dopamine in the synaptic cleft and intense reward signaling. (Amphetamines, conversely, force the active release of dopamine from vesicles)."
+    },
+    {
+        "id": 60,
+        "faculty": "Cam Ha Thai Tran",
+        "session": "B5: Blood Brain Barrier",
+        "question": "To maintain the chemical sanctuary of the brain, capillary endothelial cells heavily express specific efflux transporters on their luminal surfaces, which actively pump lipophilic toxins and drugs back into the bloodstream. Which specific ATP-binding cassette (ABC) transporter is the most prominent and clinically significant in this role?",
+        "options": [
+            "GLUT-1",
+            "OATP1A2",
+            "P-glycoprotein (ABCB1)",
+            "LAT-1",
+            "Sodium-potassium ATPase"
+        ],
+        "correct_answer": "P-glycoprotein (ABCB1)",
+        "explanation": "P-glycoprotein (P-gp, encoded by the ABCB1/MDR1 gene) is a critical active efflux pump highly expressed on the luminal (blood-facing) membrane of brain endothelial cells. It actively pumps a vast array of lipophilic drugs and toxins out of the endothelial cell and back into the blood, preventing them from entering the brain parenchyma."
+    },
+    {
+        "id": 61,
+        "faculty": "Cam Ha Thai Tran",
+        "session": "B5: Blood Brain Barrier",
+        "question": "The brain constantly monitors systemic hydration and salt levels to regulate thirst and vasopressin release. Because the blood-brain barrier blocks ions, this sensory function is performed by a specific circumventricular organ located in the anterior wall of the third ventricle. What is the name of this structure?",
+        "options": [
+            "Area postrema",
+            "Subfornical organ",
+            "Median eminence",
+            "Pineal gland",
+            "Organum vasculosum of the lamina terminalis (OVLT)"
+        ],
+        "correct_answer": "Organum vasculosum of the lamina terminalis (OVLT)",
+        "explanation": "The Organum Vasculosum of the Lamina Terminalis (OVLT) is a highly vascularized circumventricular organ lacking a BBB. Located in the anterior wall of the third ventricle, its neurons act as primary osmoreceptors, detecting changes in blood osmolarity and sodium concentration to regulate thirst and ADH secretion. (The area postrema detects emetic toxins)."
+    },
+    {
+        "id": 62,
+        "faculty": "Joshua Fitzgerald",
+        "session": "B5: (Pre-Recorded Video) Child Development",
+        "question": "According to Jean Piaget's stages of cognitive development, the ability to understand 'conservation'—for example, recognizing that the volume of liquid remains exactly the same when poured from a short, wide glass into a tall, thin glass—is characteristically achieved during which specific stage?",
+        "options": [
+            "Sensorimotor stage",
+            "Preoperational stage",
+            "Concrete operational stage",
+            "Formal operational stage",
+            "Latency stage"
+        ],
+        "correct_answer": "Concrete operational stage",
+        "explanation": "Piaget described four stages of cognitive development. The concept of conservation (understanding that quantity, length, or number are unrelated to the arrangement or appearance of the object) is a hallmark achievement of the Concrete Operational stage, which typically spans from ages 7 to 11 years."
+    },
+    {
+        "id": 63,
+        "faculty": "Joshua Fitzgerald",
+        "session": "B5: (Pre-Recorded Video) Child Development",
+        "question": "In the timeline of normal infant social and emotional development, early reflexive behaviors gradually give way to purposeful interactions. At what specific average age range does the true 'social smile' (smiling purposefully in direct response to a human face) typically first emerge?",
+        "options": [
+            "Immediately at birth",
+            "2 to 3 weeks",
+            "6 to 8 weeks",
+            "4 to 5 months",
+            "6 to 7 months"
+        ],
+        "correct_answer": "6 to 8 weeks",
+        "explanation": "While newborns exhibit reflexive smiles (often during REM sleep), the true 'social smile'—an intentional, reciprocal smile directed specifically at a caregiver's face—is a critical early developmental milestone that typically emerges between 6 and 8 weeks (roughly 2 months) of age."
+    },
+    {
+        "id": 64,
+        "faculty": "Joshua Fitzgerald",
+        "session": "B5: (Pre-Recorded Video) Adolescent Development",
+        "question": "Psychologist James Marcia categorized adolescent identity formation into four distinct statuses based on the dimensions of 'exploration' and 'commitment'. Which specific status describes an adolescent who has made firm commitments to life goals or beliefs without having ever engaged in any active exploration or identity crisis?",
+        "options": [
+            "Identity diffusion",
+            "Moratorium",
+            "Identity achievement",
+            "Foreclosure",
+            "Role confusion"
+        ],
+        "correct_answer": "Foreclosure",
+        "explanation": "Marcia's 'Foreclosure' status defines an individual who has committed to an identity (often adopting the roles, values, or political/religious beliefs of their parents or authority figures) without ever undergoing an active period of questioning or exploration (an identity crisis)."
+    },
+    {
+        "id": 65,
+        "faculty": "Joshua Fitzgerald",
+        "session": "B5: (Pre-Recorded Video) Adolescent Development",
+        "question": "The adolescent growth spurt is a dramatic period of physical change, marked objectively by Peak Height Velocity (PHV), the point at which the growth rate is maximum. According to normative pediatric data, what is the exact average age of PHV for males compared to females?",
+        "options": [
+            "Both reach PHV at exactly 12 years",
+            "Males at 12 years, Females at 14 years",
+            "Males at 14 years, Females at 12 years",
+            "Males at 16 years, Females at 14 years",
+            "Males at 10 years, Females at 12 years"
+        ],
+        "correct_answer": "Males at 14 years, Females at 12 years",
+        "explanation": "Puberty and the associated growth spurt begin significantly earlier in girls than in boys. On average, females hit their Peak Height Velocity (PHV) at 12 years of age, whereas males hit their PHV at 14 years of age."
+    },
+    {
+        "id": 66,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Development & Plasticity",
+        "question": "During early neural tube development, the differentiation and patterning of the ventral spinal cord (including the specification of motor neurons) is primarily driven by a concentration gradient of a specific morphogen. Which molecule, secreted heavily by the notochord and the floor plate, acts as this ventralizing signal?",
+        "options": [
+            "Bone morphogenetic protein 4 (BMP4)",
+            "Wnt",
+            "Fibroblast growth factor 8 (FGF8)",
+            "Sonic hedgehog (Shh)",
+            "Retinoic acid"
+        ],
+        "correct_answer": "Sonic hedgehog (Shh)",
+        "explanation": "Dorsoventral patterning of the neural tube is controlled by opposing morphogen gradients. The dorsal patterning is driven by BMPs and Wnts from the roof plate and overlying ectoderm, while ventral patterning (which induces motor neuron formation) is driven almost exclusively by Sonic hedgehog (Shh) secreted by the underlying notochord and the floor plate of the neural tube."
+    },
+    {
+        "id": 67,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Development & Plasticity",
+        "question": "Primary neurulation involves the folding of the neural plate into a tube, which typically closes first in the cervical region and then 'zips' closed toward the open cranial and caudal ends. Failure of the caudal neuropore to close results in spina bifida. On which specific day of embryonic development does the caudal neuropore normally close?",
+        "options": [
+            "Day 18",
+            "Day 21",
+            "Day 25",
+            "Day 28",
+            "Day 35"
+        ],
+        "correct_answer": "Day 28",
+        "explanation": "The timing of neuropore closure is highly precise and clinically relevant. The cranial (anterior) neuropore closes on approximately day 25 of gestation, and the caudal (posterior) neuropore closes shortly after, on approximately day 28. Nutritional deficiencies (like folate) during this exact 4th-week window lead to neural tube defects."
+    },
+    {
+        "id": 68,
+        "faculty": "Anayansi Lombardero",
+        "session": "B5: Behavioral Sleep Medicine",
+        "question": "The endogenous human circadian clock, located in the suprachiasmatic nucleus, does not run on a perfect 24-hour cycle and requires daily environmental entrainment (primarily light) to stay synchronized with the Earth's rotation. In a completely time-free environment, what is the exact average length of this endogenous cycle?",
+        "options": [
+            "23.5 hours",
+            "24.0 hours",
+            "24.2 hours",
+            "25.0 hours",
+            "28.0 hours"
+        ],
+        "correct_answer": "24.2 hours",
+        "explanation": "Classical isolation experiments in time-free environments (bunkers/caves without sunlight or clocks) have demonstrated that the intrinsic, 'free-running' period of the human circadian pacemaker averages roughly 24.2 hours (slightly longer than a true day)."
+    },
+    {
+        "id": 69,
+        "faculty": "Anayansi Lombardero",
+        "session": "B5: Behavioral Sleep Medicine",
+        "question": "In Cognitive Behavioral Therapy for Insomnia (CBT-I), sleep restriction therapy requires calculating the patient's sleep efficiency to systematically adjust their 'time in bed' prescription. How is sleep efficiency specifically calculated?",
+        "options": [
+            "Total sleep time divided by total time in bed, multiplied by 100",
+            "Total time in bed minus sleep latency, multiplied by 100",
+            "Total REM sleep time divided by non-REM sleep time, multiplied by 100",
+            "Total sleep time divided by 8 hours, multiplied by 100",
+            "Total time in bed divided by total sleep time, multiplied by 100"
+        ],
+        "correct_answer": "Total sleep time divided by total time in bed, multiplied by 100",
+        "explanation": "Sleep efficiency is a critical metric in CBT-I. It is calculated by dividing the actual Total Sleep Time (TST) by the Total Time in Bed (TIB), and multiplying by 100 to get a percentage. Sleep restriction therapy uses this number, often aiming to push the efficiency above 85-90% before allowing the patient to spend more time in bed."
+    },
+    {
+        "id": 70,
+        "faculty": "Anayansi Lombardero",
+        "session": "B5: Biopsychosocial Aspects Of Pain",
+        "question": "In the clinical evaluation of chronic pain, terminology is used to precisely describe altered sensory processing. A patient reports experiencing severe, burning pain merely from the light touch of a cotton swab or the brush of a bedsheet—stimuli that do not normally provoke pain. What is the specific clinical term for this phenomenon?",
+        "options": [
+            "Hyperalgesia",
+            "Dysesthesia",
+            "Hyperpathia",
+            "Allodynia",
+            "Paresthesia"
+        ],
+        "correct_answer": "Allodynia",
+        "explanation": "Allodynia is explicitly defined as the experience of pain in response to a stimulus that does not normally provoke pain (e.g., light touch, wind, temperature changes). Hyperalgesia, by contrast, is an exaggerated pain response to a stimulus that is already normally painful (e.g., a pinprick feeling like a knife stab)."
+    },
+    {
+        "id": 71,
+        "faculty": "Anayansi Lombardero",
+        "session": "B5: Biopsychosocial Aspects Of Pain",
+        "question": "The behavioral response to chronic pain is heavily shaped by operant conditioning. When a patient avoids physical activity or work because that avoidance successfully prevents an anticipated spike in pain or distress, this avoidance behavior becomes strongly reinforced. Which specific operant mechanism maintains this disability?",
+        "options": [
+            "Positive reinforcement",
+            "Negative reinforcement",
+            "Positive punishment",
+            "Negative punishment",
+            "Extinction"
+        ],
+        "correct_answer": "Negative reinforcement",
+        "explanation": "In operant conditioning, negative reinforcement occurs when a behavior (avoiding activity) is strengthened and increases in frequency because it successfully removes or prevents an aversive stimulus (the anticipated pain). This is the primary driver of fear-avoidance and 'Disuse Syndrome' in chronic pain patients."
+    },
+    {
+        "id": 72,
+        "faculty": "Clare Bajamundi-Plyler",
+        "session": "B5: (Pre-Recorded Video) Emotions",
+        "question": "Bilateral lesions of the amygdala produce Klüver-Bucy syndrome. Among the diverse, functionally distinct nuclei within the amygdala, which specific nucleus is considered the primary output center, projecting directly to the hypothalamus and brainstem to mediate the physiological and autonomic signs of fear?",
+        "options": [
+            "Basolateral nucleus",
+            "Corticomedial nucleus",
+            "Central nucleus",
+            "Lateral nucleus",
+            "Intercalated masses"
+        ],
+        "correct_answer": "Central nucleus",
+        "explanation": "The amygdala processes threats through specific internal circuits. The basolateral nuclei receive sensory input from the cortex and thalamus, but the central nucleus serves as the main output hub. It projects to the hypothalamus (triggering sympathetic activation) and brainstem (triggering freezing behaviors) to orchestrate the full fear response."
+    },
+    {
+        "id": 73,
+        "faculty": "Clare Bajamundi-Plyler",
+        "session": "B5: (Pre-Recorded Video) Emotions",
+        "question": "The amygdala is classically divided into three major functional groups of nuclei. While the central nucleus directs the output of fear responses, which specific group of nuclei serves as the primary input station, receiving the vast majority of highly processed sensory information directly from the cerebral cortex and thalamus?",
+        "options": [
+            "Central nucleus",
+            "Corticomedial nuclei",
+            "Basolateral nuclei",
+            "Medial nucleus",
+            "Anterior amygdaloid area"
+        ],
+        "correct_answer": "Basolateral nuclei",
+        "explanation": "The basolateral complex of the amygdala is the primary sensory interface. It receives highly processed visual, auditory, and somatosensory information from the cerebral cortex and the sensory thalamus, evaluates the emotional significance of the stimuli, and then relays this information to the central nucleus for action."
+    },
+    {
+        "id": 74,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Regeneration",
+        "question": "In the central nervous system, attempts at axonal regeneration after injury are profoundly inhibited by the formation of a dense glial scar. Which specific class of extracellular matrix molecules, secreted primarily by reactive astrocytes, constitutes the major molecular inhibitor within this barrier?",
+        "options": [
+            "Laminins",
+            "Fibronectins",
+            "Chondroitin sulfate proteoglycans (CSPGs)",
+            "Heparan sulfate proteoglycans",
+            "Collagen type IV"
+        ],
+        "correct_answer": "Chondroitin sulfate proteoglycans (CSPGs)",
+        "explanation": "Following CNS injury, reactive astrocytes migrate to the lesion site and form a physical glial scar. Crucially, they also secrete large quantities of Chondroitin Sulfate Proteoglycans (CSPGs) into the extracellular matrix. These CSPGs are highly inhibitory molecules that cause advancing axonal growth cones to collapse, completely thwarting regeneration."
+    },
+    {
+        "id": 75,
+        "faculty": "Chris von Bartheld",
+        "session": "B5: Regeneration",
+        "question": "Peripheral nerve axons possess the remarkable ability to regenerate following transection, provided they can follow the bands of Büngner formed by Schwann cells. Under optimal conditions, what is the generally accepted average rate of this axonal regeneration in humans?",
+        "options": [
+            "0.1 millimeters per day",
+            "1 to 2 millimeters per day",
+            "1 centimeter per day",
+            "5 centimeters per day",
+            "1 inch per day"
+        ],
+        "correct_answer": "1 to 2 millimeters per day",
+        "explanation": "The rate of peripheral nerve regeneration is slow and governed by the rate of slow axonal transport of the cytoskeletal proteins (tubulin, actin) needed to rebuild the axon. In humans, this rate is classically estimated to be approximately 1 to 2 millimeters per day (or roughly 1 inch per month)."
+    },
+    {
+        "id": 76,
+        "faculty": "Sarah Anderson",
+        "session": "B5: (Pre-Recorded Video) Cognition And Language",
+        "question": "Broca's area is a critical cortical hub for speech production and language output. According to the classic cytoarchitectural map created by Korbinian Brodmann, Broca's area specifically corresponds to which numbered areas in the dominant inferior frontal gyrus?",
+        "options": [
+            "Brodmann areas 17 and 18",
+            "Brodmann areas 22 and 39",
+            "Brodmann areas 41 and 42",
+            "Brodmann areas 44 and 45",
+            "Brodmann areas 3, 1, and 2"
+        ],
+        "correct_answer": "Brodmann areas 44 and 45",
+        "explanation": "Broca's area is anatomically defined as the pars opercularis and pars triangularis of the inferior frontal gyrus. In Brodmann's cytoarchitectural mapping, this corresponds precisely to Brodmann areas 44 and 45. (Wernicke's area is primarily area 22)."
+    },
+    {
+        "id": 77,
+        "faculty": "Sarah Anderson",
+        "session": "B5: (Pre-Recorded Video) Cognition And Language",
+        "question": "A patient presents with fluent but entirely nonsensical speech ('word salad') and profound impairment in auditory comprehension. Remarkably, however, the patient exhibits a striking, isolated preservation of the ability to flawlessly repeat long sentences spoken to them. This specific presentation defines which rare aphasia syndrome?",
+        "options": [
+            "Conduction aphasia",
+            "Wernicke's aphasia",
+            "Transcortical sensory aphasia",
+            "Transcortical motor aphasia",
+            "Global aphasia"
+        ],
+        "correct_answer": "Transcortical sensory aphasia",
+        "explanation": "Transcortical sensory aphasia is caused by lesions in the temporo-parieto-occipital junction that spare Wernicke's area, Broca's area, and the arcuate fasciculus connecting them. Therefore, patients have the severe comprehension deficits of Wernicke's aphasia, but their ability to repeat words verbatim remains completely, paradoxically intact."
+    },
+    {
+        "id": 78,
+        "faculty": "Sarah Anderson",
+        "session": "B5: (Pre-Recorded Video) Cognition And Language",
+        "question": "The planum temporale is a flat cortical area located just posterior to the primary auditory cortex within the Sylvian fissure. It exhibits one of the most significant gross anatomical asymmetries in the human brain. The planum temporale is physically and functionally associated with which of the following critical language centers?",
+        "options": [
+            "Broca's area",
+            "Wernicke's area",
+            "Exner's area",
+            "Angular gyrus",
+            "Supplementary motor area"
+        ],
+        "correct_answer": "Wernicke's area",
+        "explanation": "The planum temporale constitutes the core of Wernicke's area (language comprehension). In the vast majority of humans, the planum temporale is significantly larger in the left (language-dominant) hemisphere compared to the right, an asymmetry that is often visible even on gross anatomical inspection of the brain."
+    },
+    {
+        "id": 79,
+        "faculty": "Lee Gerwitz",
+        "session": "B5: Multiple Sclerosis Lumbar Puncture",
+        "question": "When analyzing cerebrospinal fluid (CSF) for suspected multiple sclerosis, the IgG index is frequently calculated to prove intrathecal antibody production. The IgG index compares the CSF/serum IgG ratio to the CSF/serum ratio of which other specific protein to definitively adjust for blood-brain barrier permeability?",
+        "options": [
+            "Prealbumin",
+            "Transferrin",
+            "Myelin basic protein",
+            "C-reactive protein",
+            "Albumin"
+        ],
+        "correct_answer": "Albumin",
+        "explanation": "The IgG index formula is: (CSF IgG / Serum IgG) / (CSF Albumin / Serum Albumin). Albumin is produced exclusively in the liver, not in the CNS. Therefore, comparing IgG to albumin allows clinicians to determine if elevated CSF IgG is due to a leaky blood-brain barrier (where albumin would also be elevated) or true local intrathecal synthesis by plasma cells inside the CNS (as seen in MS)."
+    },
+    {
+        "id": 80,
+        "faculty": "Lee Gerwitz",
+        "session": "B5: Multiple Sclerosis Lumbar Puncture",
+        "question": "A diagnostic lumbar puncture in an adult must be performed safely below the termination of the spinal cord (the conus medullaris) to avoid iatrogenic spinal cord injury. In a normal adult, the conus medullaris typically terminates exactly at the level of which specific intervertebral disc space?",
+        "options": [
+            "T10-T11",
+            "T12-L1",
+            "L1-L2",
+            "L3-L4",
+            "L5-S1"
+        ],
+        "correct_answer": "L1-L2",
+        "explanation": "During human development, the vertebral column grows faster than the spinal cord. Consequently, in a normal adult, the solid spinal cord ends as the conus medullaris at the lower border of the L1 vertebra or the L1-L2 intervertebral disc space. Lumbar punctures are therefore performed safely at L3-L4 or L4-L5."
+    },
+    {
+        "id": 81,
+        "faculty": "Lee Gerwitz",
+        "session": "B5: Multiple Sclerosis Lumbar Puncture",
+        "question": "Normal cerebrospinal fluid (CSF) in a healthy adult is a clear, colorless ultrafiltrate that contains very few cells. What is the specific, universally accepted absolute upper limit for a normal white blood cell (WBC) count in the CSF of a healthy adult?",
+        "options": [
+            "0 cells per microliter",
+            "5 cells per microliter",
+            "15 cells per microliter",
+            "50 cells per microliter",
+            "100 cells per microliter"
+        ],
+        "correct_answer": "5 cells per microliter",
+        "explanation": "Normal adult CSF is virtually acellular. The strict upper limit of normal is 5 white blood cells per microliter (or cubic millimeter), and these should be exclusively lymphocytes or monocytes. The presence of any polymorphonuclear leukocytes (neutrophils), or a WBC count >5, is abnormal and indicates inflammation or infection."
+    },
+    {
+        "id": 82,
+        "faculty": "Melissa Bloch",
+        "session": "B5: (Recorded Lecture) Epilepsy, Brain Tumors, CNS Infections",
+        "question": "Medulloblastomas are the most common highly malignant pediatric brain tumors, arising exclusively in the cerebellum. Histologically, they are characterized by sheets of densely packed, small round blue cells that frequently arrange themselves in circular patterns around a central core of neuropil. What is the specific pathological name for these distinctive structures?",
+        "options": [
+            "Perivascular pseudorosettes",
+            "Homer-Wright rosettes",
+            "Flexner-Wintersteiner rosettes",
+            "Rosenthal fibers",
+            "Psammoma bodies"
+        ],
+        "correct_answer": "Homer-Wright rosettes",
+        "explanation": "The histological hallmark of medulloblastoma (and other primitive neuroectodermal tumors) is the Homer-Wright rosette, where tumor cells arrange themselves radially around a central core of pale, pink fibrillary neuropil (axonal processes). This contrasts with ependymomas, which form perivascular pseudorosettes around blood vessels."
+    },
+    {
+        "id": 83,
+        "faculty": "Melissa Bloch",
+        "session": "B5: (Recorded Lecture) Epilepsy, Brain Tumors, CNS Infections",
+        "question": "Levetiracetam is a widely prescribed, broad-spectrum antiepileptic drug with a highly unique mechanism of action. Unlike older anticonvulsants that target voltage-gated sodium channels or GABA-A receptors, levetiracetam binds specifically to which unique presynaptic synaptic vesicle protein to modulate neurotransmitter release?",
+        "options": [
+            "Synaptobrevin (VAMP)",
+            "SNAP-25",
+            "Synaptotagmin-1",
+            "Synaptic vesicle glycoprotein 2A (SV2A)",
+            "Voltage-gated calcium channel alpha-2-delta subunit"
+        ],
+        "correct_answer": "Synaptic vesicle glycoprotein 2A (SV2A)",
+        "explanation": "Levetiracetam (Keppra) has a completely novel mechanism of action compared to classical antiepileptics. It binds selectively and with high affinity to Synaptic Vesicle Glycoprotein 2A (SV2A), a ubiquitous protein found on the membranes of neurotransmitter vesicles, thereby modulating the exocytosis of neurotransmitters (like glutamate) during high-frequency firing."
+    },
+    {
+        "id": 84,
+        "faculty": "Melissa Bloch",
+        "session": "B5: (Recorded Lecture) Epilepsy, Brain Tumors, CNS Infections",
+        "question": "A 40-year-old patient with advanced HIV presents with a subacute headache and confusion. A lumbar puncture is performed, revealing an opening pressure of 35 cmH2O and a mild lymphocytic pleocytosis. India ink preparation of the CSF reveals thick-encapsulated yeast cells. Infection with which specific organism is definitively confirmed?",
+        "options": [
+            "Toxoplasma gondii",
+            "Histoplasma capsulatum",
+            "Cryptococcus neoformans",
+            "Coccidioides immitis",
+            "Candida albicans"
+        ],
+        "correct_answer": "Cryptococcus neoformans",
+        "explanation": "Cryptococcus neoformans is an opportunistic fungus that frequently causes meningoencephalitis in immunocompromised patients (e.g., AIDS). It classically presents with significantly elevated CSF opening pressures. The definitive diagnostic stain is India ink, which highlights the massive, thick polysaccharide capsule surrounding the yeast cells by creating a clear halo against a dark background."
+    },
+    {
+        "id": 85,
+        "faculty": "Melissa Bloch",
+        "session": "B5: (Recorded Lecture) Epilepsy, Brain Tumors, CNS Infections",
+        "question": "A 35-year-old man presents with new-onset seizures and is diagnosed with an oligodendroglioma following surgical resection of a calcified frontal lobe mass. Which specific molecular genetic alteration is considered the diagnostic hallmark and a highly favorable prognostic indicator (predicting good response to chemotherapy) for this specific type of glioma?",
+        "options": [
+            "IDH1 mutation without chromosomal deletion",
+            "EGFR amplification",
+            "MGMT promoter methylation",
+            "1p/19q codeletion",
+            "BRAF V600E mutation"
+        ],
+        "correct_answer": "1p/19q codeletion",
+        "explanation": "The World Health Organization explicitly defines oligodendroglioma by the presence of an IDH mutation coupled with the whole-arm codeletion of chromosomes 1p and 19q. The 1p/19q codeletion is not only the diagnostic hallmark of oligodendrogliomas but is also a robust biomarker for a favorable prognosis and a high sensitivity to alkylating chemotherapy."
+    },
+    {
+        "id": 86,
+        "faculty": "Lali Sekhon",
+        "session": "B5: Spinal Cord Trauma Brain Trauma",
+        "question": "The ASIA Impairment Scale is strictly used to classify the severity of spinal cord injuries. A patient is evaluated and found to have motor function preserved below the neurological level, but more than half of the key muscles below the neurological level have a muscle grade of less than 3 (meaning they cannot move against gravity). Which specific ASIA grade does this define?",
+        "options": [
+            "ASIA Grade A",
+            "ASIA Grade B",
+            "ASIA Grade C",
+            "ASIA Grade D",
+            "ASIA Grade E"
+        ],
+        "correct_answer": "ASIA Grade C",
+        "explanation": "Under the ASIA classification: Grade A is complete. Grade B is sensory only. Grade C is 'Motor Useless' (motor function is preserved below the level, but more than half of key muscles have a grade < 3, meaning they cannot overcome gravity). Grade D is 'Motor Useful' (at least half of key muscles have a grade >= 3)."
+    },
+    {
+        "id": 87,
+        "faculty": "Lali Sekhon",
+        "session": "B5: Spinal Cord Trauma Brain Trauma",
+        "question": "In the critical care management of a severe traumatic brain injury, an osmotic diuretic is frequently administered to actively draw water out of the brain parenchyma and reduce life-threatening intracranial hypertension. What is the specific, accepted dose range of intravenous mannitol used to effectively achieve this?",
+        "options": [
+            "0.01 to 0.05 g/kg",
+            "0.25 to 1.0 g/kg",
+            "2.0 to 5.0 g/kg",
+            "10.0 to 15.0 g/kg",
+            "0.1 to 0.2 g/kg"
+        ],
+        "correct_answer": "0.25 to 1.0 g/kg",
+        "explanation": "According to severe TBI management guidelines, mannitol is highly effective for the control of raised intracranial pressure. The recommended, effective therapeutic dose range for an intravenous bolus of mannitol is 0.25 to 1.0 grams per kilogram of body weight."
+    },
+    {
+        "id": 88,
+        "faculty": "Lali Sekhon",
+        "session": "B5: Spinal Cord Trauma Brain Trauma",
+        "question": "The National Acute Spinal Cord Injury Study II (NASCIS II) investigated high-dose methylprednisolone in acute SCI. While controversial, the secondary analysis established a strict temporal window. According to the protocol, to achieve any potential neurological benefit, the steroid bolus must be initiated specifically within what exact timeframe following the acute injury?",
+        "options": [
+            "Within 1 hour",
+            "Within 4 hours",
+            "Within 8 hours",
+            "Within 12 hours",
+            "Within 24 hours"
+        ],
+        "correct_answer": "Within 8 hours",
+        "explanation": "The NASCIS II trial reported that high-dose methylprednisolone significantly increased motor and sensory recovery only if the infusion was initiated within strictly 8 hours of the acute spinal cord injury. Administration after 8 hours showed no benefit and potentially worsened outcomes."
+    },
+    {
+        "id": 89,
+        "faculty": "Nicole Jacobs; Kelsey Gipe",
+        "session": "B5: (REQUIRED) Professionalism in Social Media",
+        "question": "Under the strict guidelines of the HIPAA Privacy Rule, healthcare providers must de-identify patient information before discussing clinical cases publicly, for research, or online. To meet the 'Safe Harbor' standard of de-identification, the law explicitly mandates the removal of how many specific, distinct categories of identifiers?",
+        "options": [
+            "5",
+            "10",
+            "12",
+            "18",
+            "21"
+        ],
+        "correct_answer": "18",
+        "explanation": "The HIPAA Privacy Rule provides a 'Safe Harbor' method for de-identification, which legally requires the absolute removal of 18 specific types of identifiers (including names, all geographic subdivisions smaller than a state, all dates related to an individual, telephone numbers, IP addresses, full-face photos, etc.) to ensure the health information is no longer protected."
+    },
+    {
+        "id": 90,
+        "faculty": "Nicole Jacobs; Kelsey Gipe",
+        "session": "B5: (REQUIRED) Professionalism in Social Media",
+        "question": "A physician receives a direct 'friend request' from a current patient on a personal, non-clinical social media platform (e.g., Facebook). According to the American Medical Association's official guidelines regarding digital professionalism, what is the most explicitly recommended action for the physician?",
+        "options": [
+            "Accept the request if the patient has a chronic illness to improve communication",
+            "Accept the request but utilize privacy settings to restrict the patient from viewing photos",
+            "Decline the request to actively maintain professional boundaries",
+            "Accept the request only if the patient initiated it independently",
+            "Create a secondary, anonymous personal profile to accept the request"
+        ],
+        "correct_answer": "Decline the request to actively maintain professional boundaries",
+        "explanation": "Professional medical societies, including the AMA, strongly advise physicians to maintain strict boundaries between their professional and personal lives online. The explicit recommendation is to decline personal friend requests from patients to protect patient privacy, avoid conflicts of interest, and preserve the integrity of the therapeutic relationship."
+    },
+    {
+        "id": 91,
+        "faculty": "Jon Artz",
+        "session": "B5: Memory/Dementias/Alzheimer's",
+        "question": "Early-onset familial Alzheimer's disease accounts for a very small minority of all cases but is driven by highly penetrant, autosomal dominant genetic mutations that alter amyloid precursor protein processing. The most common mutations causing this early-onset form occur in the presenilin 1 (PSEN1) gene. On which specific human chromosome is the PSEN1 gene located?",
+        "options": [
+            "Chromosome 1",
+            "Chromosome 14",
+            "Chromosome 19",
+            "Chromosome 21",
+            "Chromosome 4"
+        ],
+        "correct_answer": "Chromosome 14",
+        "explanation": "Mutations in the Presenilin 1 (PSEN1) gene on Chromosome 14 are the most common cause of early-onset familial Alzheimer's disease. (Mutations in Presenilin 2 are on Chromosome 1, and mutations in the Amyloid Precursor Protein itself are on Chromosome 21. ApoE4, a risk factor for late-onset, is on Chromosome 19)."
+    },
+    {
+        "id": 92,
+        "faculty": "Jon Artz",
+        "session": "B5: Memory/Dementias/Alzheimer's",
+        "question": "The definitive post-mortem diagnosis of Alzheimer's disease relies on the histological identification of extracellular senile plaques composed of beta-amyloid. Which specific histological stain is classically used by pathologists to identify this amyloid, producing a characteristic 'apple-green birefringence' when viewed under polarized light?",
+        "options": [
+            "Periodic acid-Schiff (PAS) stain",
+            "Luxol fast blue",
+            "Congo red",
+            "Silver stain (Bielschowsky)",
+            "Prussian blue"
+        ],
+        "correct_answer": "Congo red",
+        "explanation": "Congo red is the classic, definitive histochemical stain for amyloid proteins. When stained with Congo red and viewed under polarized light, the beta-pleated sheet structure of the amyloid fibrils in Alzheimer's disease plaques displays a striking, pathognomonic apple-green birefringence."
+    },
+    {
+        "id": 93,
+        "faculty": "Jon Artz",
+        "session": "B5: Memory/Dementias/Alzheimer's",
+        "question": "The Montreal Cognitive Assessment (MoCA) is a widely utilized, highly sensitive 30-point screening tool for detecting mild cognitive impairment and early dementia. What is the specific, validated score threshold out of 30 that classically distinguishes a 'normal' performance from cognitive impairment?",
+        "options": [
+            "20 or greater",
+            "22 or greater",
+            "24 or greater",
+            "26 or greater",
+            "28 or greater"
+        ],
+        "correct_answer": "26 or greater",
+        "explanation": "On the Montreal Cognitive Assessment (MoCA), a score of 26 or greater (out of a maximum 30) is considered normal cognitive functioning. Scores of 18-25 indicate mild cognitive impairment, 10-17 indicate moderate impairment, and <10 indicate severe impairment."
+    },
+    {
+        "id": 94,
+        "faculty": "Carl Sievert",
+        "session": "B5: Cranial Nerves",
+        "question": "During embryonic development, the branchial (pharyngeal) arches give rise to distinct musculoskeletal structures in the head and neck, with each arch innervated exclusively by a specific cranial nerve. The muscles of facial expression are derived entirely from the second branchial arch. Which specific cranial nerve innervates the derivatives of this arch?",
+        "options": [
+            "Trigeminal nerve (CN V)",
+            "Facial nerve (CN VII)",
+            "Glossopharyngeal nerve (CN IX)",
+            "Vagus nerve (CN X)",
+            "Hypoglossal nerve (CN XII)"
+        ],
+        "correct_answer": "Facial nerve (CN VII)",
+        "explanation": "The cranial nerves map directly to the embryological branchial arches. Arch 1 is innervated by the Trigeminal nerve (CN V - muscles of mastication). Arch 2 is innervated by the Facial nerve (CN VII - muscles of facial expression). Arch 3 is CN IX, and Arches 4/6 are CN X."
+    },
+    {
+        "id": 95,
+        "faculty": "Carl Sievert",
+        "session": "B5: Cranial Nerves",
+        "question": "Parasympathetic innervation to the pupillary sphincter and the ciliary muscle originates in the Edinger-Westphal nucleus of the midbrain. The preganglionic fibers travel with the oculomotor nerve (CN III). In which specific parasympathetic ganglion located within the orbit do these fibers synapse before sending postganglionic fibers to the eye?",
+        "options": [
+            "Pterygopalatine ganglion",
+            "Otic ganglion",
+            "Submandibular ganglion",
+            "Ciliary ganglion",
+            "Trigeminal ganglion"
+        ],
+        "correct_answer": "Ciliary ganglion",
+        "explanation": "Preganglionic parasympathetic fibers traveling with CN III (Oculomotor nerve) enter the orbit and synapse strictly in the ciliary ganglion. The postganglionic fibers then travel via the short ciliary nerves to innervate the sphincter pupillae (causing miosis) and the ciliary muscle (causing accommodation)."
+    },
+    {
+        "id": 96,
+        "faculty": "Sarah Lopez; Lisa Calvo; Aaron Heckelman.",
+        "session": "B5: (REQUIRED) Case Conference - Josh Burgundy",
+        "question": "Acute bacterial meningitis is a catastrophic medical emergency. When administering empiric antibiotic therapy (e.g., ceftriaxone and vancomycin) to an adult with suspected Streptococcus pneumoniae meningitis, which specific adjunctive medication should ideally be given 15-20 minutes prior to or simultaneously with the first antibiotic dose to reduce severe neurological sequelae like hearing loss?",
+        "options": [
+            "Intravenous immunoglobulin (IVIG)",
+            "Dexamethasone",
+            "Acyclovir",
+            "Mannitol",
+            "Phenytoin"
+        ],
+        "correct_answer": "Dexamethasone",
+        "explanation": "In adults with suspected pneumococcal meningitis, adjunctive dexamethasone should be administered shortly before or simultaneously with the first dose of antibiotics. Antibiotic-induced bacterial lysis triggers a massive inflammatory cascade that damages the brain and cranial nerves (especially CN VIII, causing hearing loss); early steroids blunt this destructive inflammatory response."
+    },
+    {
+        "id": 97,
+        "faculty": "Sarah Lopez; Lisa Calvo; Aaron Heckelman.",
+        "session": "B5: (REQUIRED) Case Conference - Josh Burgundy",
+        "question": "In the diagnostic evaluation of suspected meningitis, the opening pressure of the cerebrospinal fluid (CSF) is critically measured during a lumbar puncture with the patient relaxed in the lateral decubitus position. What is the universally accepted, exact normal range for CSF opening pressure in a healthy adult?",
+        "options": [
+            "1 to 5 cm H2O",
+            "5 to 20 cm H2O",
+            "25 to 35 cm H2O",
+            "40 to 60 cm H2O",
+            "80 to 100 cm H2O"
+        ],
+        "correct_answer": "5 to 20 cm H2O",
+        "explanation": "In a healthy adult lying in the lateral decubitus position, the normal CSF opening pressure ranges from 5 to 20 cm H2O (or 50 to 200 mm H2O). Pressures significantly above this range (>25 cm H2O) are indicative of pathology such as bacterial meningitis, cryptococcal meningitis, or a space-occupying lesion."
+    },
+    {
+        "id": 98,
+        "faculty": "Colin Nguyen; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Ben Walken",
+        "question": "A patient with severe lower back pain and sciatica radiating down the lateral aspect of his calf to the dorsum of his foot is suspected to have an L5 nerve root compression. To specifically and sensitively test the motor function of the L5 nerve root during the physical examination, the physician should ask the patient to perform which of the following isolated movements against resistance?",
+        "options": [
+            "Plantarflexion of the ankle",
+            "Knee extension",
+            "Hip flexion",
+            "Extension of the great toe",
+            "Eversion of the foot"
+        ],
+        "correct_answer": "Extension of the great toe",
+        "explanation": "The L5 nerve root provides the dominant motor innervation to the Extensor Hallucis Longus muscle. Therefore, testing extension of the great toe against resistance is the most sensitive and specific motor test for isolating an L5 radiculopathy. (Plantarflexion tests S1, knee extension tests L3/L4, hip flexion tests L2/L3)."
+    },
+    {
+        "id": 99,
+        "faculty": "Colin Nguyen; Lisa Calvo; Aaron Heckelman",
+        "session": "B5: (REQUIRED) Case Conference: Ben Walken",
+        "question": "A patient presents with sudden, severe weakness in their right leg. The physician suspects non-organic (functional or psychogenic) weakness. The physician asks the patient to press their 'paralyzed' right heel down into the bed while simultaneously lifting their healthy left leg against resistance. The physician feels strong downward pressure from the 'paralyzed' right heel. What is the specific clinical name for this diagnostic physical exam sign?",
+        "options": [
+            "Babinski sign",
+            "Kernig's sign",
+            "Hoover's sign",
+            "Lhermitte's sign",
+            "Hoffmann's sign"
+        ],
+        "correct_answer": "Hoover's sign",
+        "explanation": "Hoover's sign is a classic bedside physical exam maneuver used to differentiate organic hemiparesis from functional (psychogenic/malingering) weakness. It relies on the principle of crossed extensor reflexes. If a patient genuinely tries to flex one hip (lift the leg), they involuntarily extend the contralateral hip (press down with the heel). In true organic weakness, the paralyzed leg cannot press down when the healthy leg lifts. In functional weakness, the 'paralyzed' leg will involuntarily press down powerfully."
+    }
+]
